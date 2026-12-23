@@ -1,0 +1,558 @@
+transaction_id,user_id,transaction_date,description,category_id,category_name,transaction_type,amount,payment_method,is_essential,year,quarter,month_num,month_name,year_month
+TXN0001,USR001,2025-01-01,Internship stipend credit,CAT001,Salary,Income,22000.0,Net Banking,Y,2025,Q1,1,Jan,2025-01
+TXN0034,USR003,2025-01-01,College canteen lunch,CAT007,Food,Expense,810.94,Debit Card,Y,2025,Q1,1,Jan,2025-01
+TXN0016,USR002,2025-01-02,Monthly salary credit,CAT001,Salary,Income,54000.0,Net Banking,Y,2025,Q1,1,Jan,2025-01
+TXN0018,USR002,2025-01-02,Monthly flat rent transfer,CAT006,Rent,Expense,14000.0,UPI,Y,2025,Q1,1,Jan,2025-01
+TXN0030,USR003,2025-01-02,Monthly salary credit,CAT001,Salary,Income,68000.0,Net Banking,Y,2025,Q1,1,Jan,2025-01
+TXN0010,USR001,2025-01-03,BMTC monthly bus pass,CAT008,Travel,Expense,559.97,UPI,Y,2025,Q1,1,Jan,2025-01
+TXN0031,USR003,2025-01-04,Monthly flat rent transfer,CAT006,Rent,Expense,16500.0,Net Banking,Y,2025,Q1,1,Jan,2025-01
+TXN0039,USR003,2025-01-04,IRCTC train ticket booking,CAT008,Travel,Expense,1465.53,Debit Card,Y,2025,Q1,1,Jan,2025-01
+TXN0004,USR001,2025-01-05,PG accommodation rent,CAT006,Rent,Expense,7500.0,Net Banking,Y,2025,Q1,1,Jan,2025-01
+TXN0005,USR001,2025-01-05,BESCOM electricity bill,CAT009,Bills,Expense,644.56,UPI,Y,2025,Q1,1,Jan,2025-01
+TXN0009,USR001,2025-01-05,Blinkit fresh vegetables,CAT007,Food,Expense,528.21,Debit Card,Y,2025,Q1,1,Jan,2025-01
+TXN0032,USR003,2025-01-05,Netflix & Spotify bundle,CAT009,Bills,Expense,2030.87,Net Banking,Y,2025,Q1,1,Jan,2025-01
+TXN0041,USR003,2025-01-06,Udemy Data Analytics course,CAT011,Education,Expense,4475.78,UPI,Y,2025,Q1,1,Jan,2025-01
+TXN0019,USR002,2025-01-07,Google One cloud storage,CAT009,Bills,Expense,1451.82,Net Banking,Y,2025,Q1,1,Jan,2025-01
+TXN0015,USR001,2025-01-10,Apollo pharmacy medicines,CAT013,Healthcare,Expense,660.76,Credit Card,Y,2025,Q1,1,Jan,2025-01
+TXN0040,USR003,2025-01-10,Home essentials order,CAT010,Shopping,Expense,5028.37,Credit Card,N,2025,Q1,1,Jan,2025-01
+TXN0002,USR001,2025-01-11,Monthly family allowance,CAT003,Scholarship,Income,6000.0,Net Banking,N,2025,Q1,1,Jan,2025-01
+TXN0023,USR002,2025-01-11,BigBasket grocery haul,CAT007,Food,Expense,498.15,UPI,Y,2025,Q1,1,Jan,2025-01
+TXN0033,USR003,2025-01-11,Zomato lunch combo,CAT007,Food,Expense,1891.42,UPI,Y,2025,Q1,1,Jan,2025-01
+TXN0020,USR002,2025-01-13,College canteen lunch,CAT007,Food,Expense,695.1,Debit Card,Y,2025,Q1,1,Jan,2025-01
+TXN0007,USR001,2025-01-15,Cafe coffee with friends,CAT007,Food,Expense,593.6,UPI,Y,2025,Q1,1,Jan,2025-01
+TXN0017,USR002,2025-01-17,Weekend SQL tutoring fee,CAT002,Freelance,Income,8900.0,Net Banking,N,2025,Q1,1,Jan,2025-01
+TXN0035,USR003,2025-01-17,Zomato lunch combo,CAT007,Food,Expense,1879.67,Cash,Y,2025,Q1,1,Jan,2025-01
+TXN0038,USR003,2025-01-17,Metro smart card recharge,CAT008,Travel,Expense,1969.45,Credit Card,Y,2025,Q1,1,Jan,2025-01
+TXN0012,USR001,2025-01-18,Amazon electronics accessory,CAT010,Shopping,Expense,2164.33,Debit Card,N,2025,Q1,1,Jan,2025-01
+TXN0021,USR002,2025-01-18,Blinkit fresh vegetables,CAT007,Food,Expense,1410.0,Credit Card,Y,2025,Q1,1,Jan,2025-01
+TXN0042,USR003,2025-01-18,Stand-up comedy show ticket,CAT012,Entertainment,Expense,2437.73,UPI,N,2025,Q1,1,Jan,2025-01
+TXN0014,USR001,2025-01-19,BookMyShow weekend show,CAT012,Entertainment,Expense,1037.11,Credit Card,N,2025,Q1,1,Jan,2025-01
+TXN0011,USR001,2025-01-20,Ola cab to railway station,CAT008,Travel,Expense,973.74,Debit Card,Y,2025,Q1,1,Jan,2025-01
+TXN0013,USR001,2025-01-21,Technical reference book,CAT011,Education,Expense,4280.22,UPI,Y,2025,Q1,1,Jan,2025-01
+TXN0036,USR003,2025-01-21,Chai and samosa break,CAT007,Food,Expense,1059.25,UPI,Y,2025,Q1,1,Jan,2025-01
+TXN0027,USR002,2025-01-22,Oracle SQL exam fee,CAT011,Education,Expense,3015.55,Net Banking,Y,2025,Q1,1,Jan,2025-01
+TXN0029,USR002,2025-01-22,Protein supplement tub,CAT014,Personal Care,Expense,759.98,Cash,N,2025,Q1,1,Jan,2025-01
+TXN0003,USR001,2025-01-23,Freelance Python script project,CAT002,Freelance,Income,2970.0,UPI,N,2025,Q1,1,Jan,2025-01
+TXN0006,USR001,2025-01-23,Fresh fruits and dairy,CAT007,Food,Expense,710.53,Credit Card,Y,2025,Q1,1,Jan,2025-01
+TXN0026,USR002,2025-01-24,Festival clothes shopping,CAT010,Shopping,Expense,2046.82,UPI,N,2025,Q1,1,Jan,2025-01
+TXN0008,USR001,2025-01-25,DMart monthly groceries,CAT007,Food,Expense,964.67,Credit Card,Y,2025,Q1,1,Jan,2025-01
+TXN0022,USR002,2025-01-25,Swiggy dinner order,CAT007,Food,Expense,1714.28,UPI,Y,2025,Q1,1,Jan,2025-01
+TXN0028,USR002,2025-01-25,Apollo pharmacy medicines,CAT013,Healthcare,Expense,1785.73,Credit Card,Y,2025,Q1,1,Jan,2025-01
+TXN0037,USR003,2025-01-25,DMart monthly groceries,CAT007,Food,Expense,801.53,UPI,Y,2025,Q1,1,Jan,2025-01
+TXN0025,USR002,2025-01-29,Intercity Volvo bus ticket,CAT008,Travel,Expense,1257.62,UPI,Y,2025,Q1,1,Jan,2025-01
+TXN0024,USR002,2025-01-31,IRCTC train ticket booking,CAT008,Travel,Expense,833.17,UPI,Y,2025,Q1,1,Jan,2025-01
+TXN0057,USR002,2025-02-01,Monthly salary credit,CAT001,Salary,Income,54000.0,Net Banking,Y,2025,Q1,2,Feb,2025-02
+TXN0064,USR002,2025-02-01,BigBasket grocery haul,CAT007,Food,Expense,696.96,UPI,Y,2025,Q1,2,Feb,2025-02
+TXN0070,USR003,2025-02-01,Monthly salary credit,CAT001,Salary,Income,68000.0,Net Banking,Y,2025,Q1,2,Feb,2025-02
+TXN0043,USR001,2025-02-02,Internship stipend credit,CAT001,Salary,Income,22000.0,Net Banking,Y,2025,Q1,2,Feb,2025-02
+TXN0067,USR002,2025-02-02,Metro smart card recharge,CAT008,Travel,Expense,959.4,Credit Card,Y,2025,Q1,2,Feb,2025-02
+TXN0051,USR001,2025-02-03,Chai and samosa break,CAT007,Food,Expense,956.7,UPI,Y,2025,Q1,2,Feb,2025-02
+TXN0059,USR002,2025-02-03,Monthly flat rent transfer,CAT006,Rent,Expense,14000.0,Net Banking,Y,2025,Q1,2,Feb,2025-02
+TXN0069,USR002,2025-02-03,Stand-up comedy show ticket,CAT012,Entertainment,Expense,2039.21,UPI,N,2025,Q1,2,Feb,2025-02
+TXN0044,USR001,2025-02-05,PG accommodation rent,CAT006,Rent,Expense,7500.0,Net Banking,Y,2025,Q1,2,Feb,2025-02
+TXN0071,USR003,2025-02-05,Monthly flat rent transfer,CAT006,Rent,Expense,16500.0,Net Banking,Y,2025,Q1,2,Feb,2025-02
+TXN0052,USR001,2025-02-07,Rapido bike taxi,CAT008,Travel,Expense,829.16,Credit Card,Y,2025,Q1,2,Feb,2025-02
+TXN0060,USR002,2025-02-07,Water and gas utility bill,CAT009,Bills,Expense,1624.49,Credit Card,Y,2025,Q1,2,Feb,2025-02
+TXN0063,USR002,2025-02-07,BigBasket grocery haul,CAT007,Food,Expense,1178.46,Cash,Y,2025,Q1,2,Feb,2025-02
+TXN0072,USR003,2025-02-07,Water and gas utility bill,CAT009,Bills,Expense,1586.53,Net Banking,Y,2025,Q1,2,Feb,2025-02
+TXN0082,USR003,2025-02-07,Stationery and notebooks,CAT011,Education,Expense,1378.56,Net Banking,Y,2025,Q1,2,Feb,2025-02
+TXN0049,USR001,2025-02-08,Swiggy dinner order,CAT007,Food,Expense,437.34,UPI,Y,2025,Q1,2,Feb,2025-02
+TXN0050,USR001,2025-02-08,Zomato lunch combo,CAT007,Food,Expense,768.16,Cash,Y,2025,Q1,2,Feb,2025-02
+TXN0061,USR002,2025-02-08,BESCOM electricity bill,CAT009,Bills,Expense,1605.97,Net Banking,Y,2025,Q1,2,Feb,2025-02
+TXN0078,USR003,2025-02-08,Udupi breakfast,CAT007,Food,Expense,2090.13,UPI,Y,2025,Q1,2,Feb,2025-02
+TXN0077,USR003,2025-02-09,DMart monthly groceries,CAT007,Food,Expense,908.28,Debit Card,Y,2025,Q1,2,Feb,2025-02
+TXN0048,USR001,2025-02-11,Swiggy dinner order,CAT007,Food,Expense,432.88,UPI,Y,2025,Q1,2,Feb,2025-02
+TXN0075,USR003,2025-02-11,Zomato lunch combo,CAT007,Food,Expense,1061.99,UPI,Y,2025,Q1,2,Feb,2025-02
+TXN0074,USR003,2025-02-13,DMart monthly groceries,CAT007,Food,Expense,953.47,Credit Card,Y,2025,Q1,2,Feb,2025-02
+TXN0046,USR001,2025-02-14,Water and gas utility bill,CAT009,Bills,Expense,523.13,Credit Card,Y,2025,Q1,2,Feb,2025-02
+TXN0054,USR001,2025-02-14,Home essentials order,CAT010,Shopping,Expense,1541.19,Credit Card,N,2025,Q1,2,Feb,2025-02
+TXN0065,USR002,2025-02-15,College canteen lunch,CAT007,Food,Expense,1626.11,UPI,Y,2025,Q1,2,Feb,2025-02
+TXN0073,USR003,2025-02-15,Jio mobile recharge,CAT009,Bills,Expense,1551.97,UPI,Y,2025,Q1,2,Feb,2025-02
+TXN0047,USR001,2025-02-17,Local supermarket snacks,CAT007,Food,Expense,608.93,UPI,Y,2025,Q1,2,Feb,2025-02
+TXN0055,USR001,2025-02-17,Oracle SQL exam fee,CAT011,Education,Expense,2870.44,UPI,Y,2025,Q1,2,Feb,2025-02
+TXN0079,USR003,2025-02-18,Ola cab to railway station,CAT008,Travel,Expense,1377.92,Credit Card,Y,2025,Q1,2,Feb,2025-02
+TXN0053,USR001,2025-02-19,Intercity Volvo bus ticket,CAT008,Travel,Expense,1001.99,UPI,Y,2025,Q1,2,Feb,2025-02
+TXN0058,USR002,2025-02-19,Weekend SQL tutoring fee,CAT002,Freelance,Income,5120.0,Net Banking,N,2025,Q1,2,Feb,2025-02
+TXN0068,USR002,2025-02-19,Diwali gift shopping,CAT010,Shopping,Expense,1604.64,UPI,N,2025,Q1,2,Feb,2025-02
+TXN0076,USR003,2025-02-19,Zomato lunch combo,CAT007,Food,Expense,1630.45,UPI,Y,2025,Q1,2,Feb,2025-02
+TXN0056,USR001,2025-02-21,PVR movie tickets,CAT012,Entertainment,Expense,859.57,UPI,N,2025,Q1,2,Feb,2025-02
+TXN0080,USR003,2025-02-21,Metro smart card recharge,CAT008,Travel,Expense,2331.92,Credit Card,Y,2025,Q1,2,Feb,2025-02
+TXN0045,USR001,2025-02-22,Electricity and maintenance,CAT009,Bills,Expense,528.99,Net Banking,Y,2025,Q1,2,Feb,2025-02
+TXN0081,USR003,2025-02-22,Amazon electronics accessory,CAT010,Shopping,Expense,3583.96,Debit Card,N,2025,Q1,2,Feb,2025-02
+TXN0083,USR003,2025-02-23,Concert pass booking,CAT012,Entertainment,Expense,1755.23,UPI,N,2025,Q1,2,Feb,2025-02
+TXN0062,USR002,2025-02-25,Blinkit fresh vegetables,CAT007,Food,Expense,1903.49,UPI,Y,2025,Q1,2,Feb,2025-02
+TXN0066,USR002,2025-02-26,Intercity Volvo bus ticket,CAT008,Travel,Expense,1932.15,UPI,Y,2025,Q1,2,Feb,2025-02
+TXN0084,USR003,2025-02-28,Monthly gym membership,CAT014,Personal Care,Expense,1284.47,UPI,N,2025,Q1,2,Feb,2025-02
+TXN0103,USR002,2025-03-01,Monthly flat rent transfer,CAT006,Rent,Expense,14000.0,UPI,Y,2025,Q1,3,Mar,2025-03
+TXN0085,USR001,2025-03-02,Internship stipend credit,CAT001,Salary,Income,23500.0,Net Banking,Y,2025,Q1,3,Mar,2025-03
+TXN0100,USR002,2025-03-02,Monthly salary credit,CAT001,Salary,Income,54000.0,Net Banking,Y,2025,Q1,3,Mar,2025-03
+TXN0109,USR002,2025-03-02,BigBasket grocery haul,CAT007,Food,Expense,735.12,UPI,Y,2025,Q1,3,Mar,2025-03
+TXN0115,USR003,2025-03-02,Monthly salary credit,CAT001,Salary,Income,68000.0,Net Banking,Y,2025,Q1,3,Mar,2025-03
+TXN0088,USR001,2025-03-04,PG accommodation rent,CAT006,Rent,Expense,7500.0,UPI,Y,2025,Q1,3,Mar,2025-03
+TXN0105,USR002,2025-03-04,College canteen lunch,CAT007,Food,Expense,1858.86,UPI,Y,2025,Q1,3,Mar,2025-03
+TXN0108,USR002,2025-03-04,BigBasket grocery haul,CAT007,Food,Expense,1926.35,Cash,Y,2025,Q1,3,Mar,2025-03
+TXN0112,USR002,2025-03-04,Festival clothes shopping,CAT010,Shopping,Expense,3722.84,UPI,N,2025,Q1,3,Mar,2025-03
+TXN0089,USR001,2025-03-05,BESCOM electricity bill,CAT009,Bills,Expense,647.73,UPI,Y,2025,Q1,3,Mar,2025-03
+TXN0091,USR001,2025-03-05,Swiggy dinner order,CAT007,Food,Expense,369.68,UPI,Y,2025,Q1,3,Mar,2025-03
+TXN0117,USR003,2025-03-05,Monthly flat rent transfer,CAT006,Rent,Expense,16500.0,UPI,Y,2025,Q1,3,Mar,2025-03
+TXN0086,USR001,2025-03-06,Monthly family allowance,CAT003,Scholarship,Income,6000.0,Net Banking,N,2025,Q1,3,Mar,2025-03
+TXN0114,USR002,2025-03-06,Laundry and dry cleaning,CAT014,Personal Care,Expense,1348.13,Cash,N,2025,Q1,3,Mar,2025-03
+TXN0122,USR003,2025-03-07,DMart monthly groceries,CAT007,Food,Expense,928.61,UPI,Y,2025,Q1,3,Mar,2025-03
+TXN0093,USR001,2025-03-08,Fresh fruits and dairy,CAT007,Food,Expense,420.81,UPI,Y,2025,Q1,3,Mar,2025-03
+TXN0106,USR002,2025-03-09,Swiggy dinner order,CAT007,Food,Expense,1893.8,UPI,Y,2025,Q1,3,Mar,2025-03
+TXN0125,USR003,2025-03-13,Petrol fuel refill,CAT008,Travel,Expense,1621.56,UPI,Y,2025,Q1,3,Mar,2025-03
+TXN0097,USR001,2025-03-14,Workshop registration fee,CAT011,Education,Expense,4154.86,Credit Card,Y,2025,Q1,3,Mar,2025-03
+TXN0124,USR003,2025-03-14,Petrol fuel refill,CAT008,Travel,Expense,938.64,Credit Card,Y,2025,Q1,3,Mar,2025-03
+TXN0128,USR003,2025-03-15,BookMyShow weekend show,CAT012,Entertainment,Expense,2200.61,Credit Card,N,2025,Q1,3,Mar,2025-03
+TXN0123,USR003,2025-03-16,Cafe coffee with friends,CAT007,Food,Expense,964.37,Cash,Y,2025,Q1,3,Mar,2025-03
+TXN0110,USR002,2025-03-18,Petrol fuel refill,CAT008,Travel,Expense,2381.57,UPI,Y,2025,Q1,3,Mar,2025-03
+TXN0113,USR002,2025-03-18,BookMyShow weekend show,CAT012,Entertainment,Expense,1630.67,UPI,N,2025,Q1,3,Mar,2025-03
+TXN0118,USR003,2025-03-19,Water and gas utility bill,CAT009,Bills,Expense,1265.25,Net Banking,Y,2025,Q1,3,Mar,2025-03
+TXN0127,USR003,2025-03-20,Oracle SQL exam fee,CAT011,Education,Expense,2921.21,Debit Card,Y,2025,Q1,3,Mar,2025-03
+TXN0104,USR002,2025-03-21,Water and gas utility bill,CAT009,Bills,Expense,1029.12,Net Banking,Y,2025,Q1,3,Mar,2025-03
+TXN0087,USR001,2025-03-22,Web design gig payout,CAT002,Freelance,Income,5530.0,Net Banking,N,2025,Q1,3,Mar,2025-03
+TXN0111,USR002,2025-03-22,IRCTC train ticket booking,CAT008,Travel,Expense,790.15,Credit Card,Y,2025,Q1,3,Mar,2025-03
+TXN0120,USR003,2025-03-22,Fresh fruits and dairy,CAT007,Food,Expense,1033.3,UPI,Y,2025,Q1,3,Mar,2025-03
+TXN0107,USR002,2025-03-24,Udupi breakfast,CAT007,Food,Expense,1101.85,UPI,Y,2025,Q1,3,Mar,2025-03
+TXN0116,USR003,2025-03-24,Mutual fund dividend credit,CAT004,Investment Return,Income,1417.72,Net Banking,N,2025,Q1,3,Mar,2025-03
+TXN0101,USR002,2025-03-25,Weekend SQL tutoring fee,CAT002,Freelance,Income,10470.0,Net Banking,N,2025,Q1,3,Mar,2025-03
+TXN0092,USR001,2025-03-26,Swiggy dinner order,CAT007,Food,Expense,989.16,Cash,Y,2025,Q1,3,Mar,2025-03
+TXN0096,USR001,2025-03-26,Flipkart shoes purchase,CAT010,Shopping,Expense,2598.12,Debit Card,N,2025,Q1,3,Mar,2025-03
+TXN0098,USR001,2025-03-26,BookMyShow weekend show,CAT012,Entertainment,Expense,1039.11,UPI,N,2025,Q1,3,Mar,2025-03
+TXN0102,USR002,2025-03-26,Savings bank interest,CAT004,Investment Return,Income,3576.12,Net Banking,N,2025,Q1,3,Mar,2025-03
+TXN0090,USR001,2025-03-27,Udupi breakfast,CAT007,Food,Expense,697.61,UPI,Y,2025,Q1,3,Mar,2025-03
+TXN0099,USR001,2025-03-28,Protein supplement tub,CAT014,Personal Care,Expense,809.69,UPI,N,2025,Q1,3,Mar,2025-03
+TXN0094,USR001,2025-03-29,BMTC monthly bus pass,CAT008,Travel,Expense,1161.06,Cash,Y,2025,Q1,3,Mar,2025-03
+TXN0126,USR003,2025-03-29,Amazon electronics accessory,CAT010,Shopping,Expense,4484.46,Debit Card,N,2025,Q1,3,Mar,2025-03
+TXN0095,USR001,2025-03-30,Petrol fuel refill,CAT008,Travel,Expense,1129.72,Debit Card,Y,2025,Q1,3,Mar,2025-03
+TXN0119,USR003,2025-03-31,DMart monthly groceries,CAT007,Food,Expense,1935.91,Credit Card,Y,2025,Q1,3,Mar,2025-03
+TXN0121,USR003,2025-03-31,Blinkit fresh vegetables,CAT007,Food,Expense,696.3,Credit Card,Y,2025,Q1,3,Mar,2025-03
+TXN0151,USR002,2025-04-01,Chai and samosa break,CAT007,Food,Expense,572.86,UPI,Y,2025,Q2,4,Apr,2025-04
+TXN0154,USR002,2025-04-01,Cafe coffee with friends,CAT007,Food,Expense,749.04,UPI,Y,2025,Q2,4,Apr,2025-04
+TXN0129,USR001,2025-04-02,Internship stipend credit,CAT001,Salary,Income,22000.0,Net Banking,Y,2025,Q2,4,Apr,2025-04
+TXN0153,USR002,2025-04-02,Swiggy dinner order,CAT007,Food,Expense,1885.93,Debit Card,Y,2025,Q2,4,Apr,2025-04
+TXN0161,USR003,2025-04-02,Monthly salary credit,CAT001,Salary,Income,68000.0,Net Banking,Y,2025,Q2,4,Apr,2025-04
+TXN0134,USR001,2025-04-03,College canteen lunch,CAT007,Food,Expense,474.04,UPI,Y,2025,Q2,4,Apr,2025-04
+TXN0145,USR002,2025-04-03,Monthly salary credit,CAT001,Salary,Income,54000.0,Net Banking,Y,2025,Q2,4,Apr,2025-04
+TXN0147,USR002,2025-04-04,Monthly flat rent transfer,CAT006,Rent,Expense,14000.0,Net Banking,Y,2025,Q2,4,Apr,2025-04
+TXN0130,USR001,2025-04-05,PG accommodation rent,CAT006,Rent,Expense,7500.0,Net Banking,Y,2025,Q2,4,Apr,2025-04
+TXN0162,USR003,2025-04-05,Monthly flat rent transfer,CAT006,Rent,Expense,16500.0,UPI,Y,2025,Q2,4,Apr,2025-04
+TXN0148,USR002,2025-04-06,Jio mobile recharge,CAT009,Bills,Expense,1575.21,UPI,Y,2025,Q2,4,Apr,2025-04
+TXN0163,USR003,2025-04-06,Jio mobile recharge,CAT009,Bills,Expense,2371.91,Net Banking,Y,2025,Q2,4,Apr,2025-04
+TXN0138,USR001,2025-04-07,BMTC monthly bus pass,CAT008,Travel,Expense,624.1,UPI,Y,2025,Q2,4,Apr,2025-04
+TXN0164,USR003,2025-04-07,Google One cloud storage,CAT009,Bills,Expense,2165.27,Net Banking,Y,2025,Q2,4,Apr,2025-04
+TXN0174,USR003,2025-04-07,Monthly gym membership,CAT014,Personal Care,Expense,719.98,UPI,N,2025,Q2,4,Apr,2025-04
+TXN0142,USR001,2025-04-08,Bowling alley outing,CAT012,Entertainment,Expense,816.77,UPI,N,2025,Q2,4,Apr,2025-04
+TXN0152,USR002,2025-04-08,Fresh fruits and dairy,CAT007,Food,Expense,1877.88,UPI,Y,2025,Q2,4,Apr,2025-04
+TXN0173,USR003,2025-04-09,Health insurance premium,CAT013,Healthcare,Expense,1496.68,Credit Card,Y,2025,Q2,4,Apr,2025-04
+TXN0143,USR001,2025-04-11,Eye checkup and glasses,CAT013,Healthcare,Expense,420.12,Debit Card,Y,2025,Q2,4,Apr,2025-04
+TXN0172,USR003,2025-04-11,BookMyShow weekend show,CAT012,Entertainment,Expense,1553.09,UPI,N,2025,Q2,4,Apr,2025-04
+TXN0132,USR001,2025-04-13,Electricity and maintenance,CAT009,Bills,Expense,875.64,UPI,Y,2025,Q2,4,Apr,2025-04
+TXN0136,USR001,2025-04-13,DMart monthly groceries,CAT007,Food,Expense,371.94,Credit Card,Y,2025,Q2,4,Apr,2025-04
+TXN0140,USR001,2025-04-13,Diwali gift shopping,CAT010,Shopping,Expense,2004.7,Credit Card,N,2025,Q2,4,Apr,2025-04
+TXN0159,USR002,2025-04-13,Bowling alley outing,CAT012,Entertainment,Expense,1957.44,Cash,N,2025,Q2,4,Apr,2025-04
+TXN0137,USR001,2025-04-14,Udupi breakfast,CAT007,Food,Expense,300.49,UPI,Y,2025,Q2,4,Apr,2025-04
+TXN0144,USR001,2025-04-15,Salon haircut and grooming,CAT014,Personal Care,Expense,420.77,Debit Card,N,2025,Q2,4,Apr,2025-04
+TXN0149,USR002,2025-04-15,Jio mobile recharge,CAT009,Bills,Expense,1250.16,Credit Card,Y,2025,Q2,4,Apr,2025-04
+TXN0133,USR001,2025-04-17,Local supermarket snacks,CAT007,Food,Expense,879.3,UPI,Y,2025,Q2,4,Apr,2025-04
+TXN0141,USR001,2025-04-17,Semester tuition installment,CAT011,Education,Expense,4211.68,UPI,Y,2025,Q2,4,Apr,2025-04
+TXN0131,USR001,2025-04-19,Airtel broadband bill,CAT009,Bills,Expense,1184.65,Net Banking,Y,2025,Q2,4,Apr,2025-04
+TXN0157,USR002,2025-04-20,Amazon electronics accessory,CAT010,Shopping,Expense,1923.23,UPI,N,2025,Q2,4,Apr,2025-04
+TXN0146,USR002,2025-04-21,Freelance Python script project,CAT002,Freelance,Income,6850.0,Net Banking,N,2025,Q2,4,Apr,2025-04
+TXN0166,USR003,2025-04-21,Local supermarket snacks,CAT007,Food,Expense,2231.59,Credit Card,Y,2025,Q2,4,Apr,2025-04
+TXN0155,USR002,2025-04-22,Uber office commute,CAT008,Travel,Expense,708.36,Credit Card,Y,2025,Q2,4,Apr,2025-04
+TXN0158,USR002,2025-04-22,Udemy Data Analytics course,CAT011,Education,Expense,1816.73,Credit Card,Y,2025,Q2,4,Apr,2025-04
+TXN0139,USR001,2025-04-23,Metro smart card recharge,CAT008,Travel,Expense,910.81,Debit Card,Y,2025,Q2,4,Apr,2025-04
+TXN0156,USR002,2025-04-23,Ola cab to railway station,CAT008,Travel,Expense,843.45,Debit Card,Y,2025,Q2,4,Apr,2025-04
+TXN0167,USR003,2025-04-24,Chai and samosa break,CAT007,Food,Expense,1301.81,Debit Card,Y,2025,Q2,4,Apr,2025-04
+TXN0171,USR003,2025-04-25,Diwali gift shopping,CAT010,Shopping,Expense,3231.21,UPI,N,2025,Q2,4,Apr,2025-04
+TXN0168,USR003,2025-04-26,Chai and samosa break,CAT007,Food,Expense,1009.05,Credit Card,Y,2025,Q2,4,Apr,2025-04
+TXN0150,USR002,2025-04-27,BigBasket grocery haul,CAT007,Food,Expense,867.38,UPI,Y,2025,Q2,4,Apr,2025-04
+TXN0160,USR002,2025-04-27,Eye checkup and glasses,CAT013,Healthcare,Expense,2002.62,UPI,Y,2025,Q2,4,Apr,2025-04
+TXN0165,USR003,2025-04-27,Local supermarket snacks,CAT007,Food,Expense,2034.75,UPI,Y,2025,Q2,4,Apr,2025-04
+TXN0169,USR003,2025-04-27,Ola cab to railway station,CAT008,Travel,Expense,1424.29,UPI,Y,2025,Q2,4,Apr,2025-04
+TXN0135,USR001,2025-04-29,Chai and samosa break,CAT007,Food,Expense,524.57,UPI,Y,2025,Q2,4,Apr,2025-04
+TXN0170,USR003,2025-04-30,Uber office commute,CAT008,Travel,Expense,1043.11,UPI,Y,2025,Q2,4,Apr,2025-04
+TXN0204,USR003,2025-05-01,Monthly salary credit,CAT001,Salary,Income,68000.0,Net Banking,Y,2025,Q2,5,May,2025-05
+TXN0175,USR001,2025-05-02,Internship stipend credit,CAT001,Salary,Income,23500.0,Net Banking,Y,2025,Q2,5,May,2025-05
+TXN0189,USR002,2025-05-03,Monthly salary credit,CAT001,Salary,Income,54000.0,Net Banking,Y,2025,Q2,5,May,2025-05
+TXN0191,USR002,2025-05-03,Monthly flat rent transfer,CAT006,Rent,Expense,14000.0,UPI,Y,2025,Q2,5,May,2025-05
+TXN0177,USR001,2025-05-04,PG accommodation rent,CAT006,Rent,Expense,7500.0,UPI,Y,2025,Q2,5,May,2025-05
+TXN0183,USR001,2025-05-04,Chai and samosa break,CAT007,Food,Expense,426.7,Debit Card,Y,2025,Q2,5,May,2025-05
+TXN0178,USR001,2025-05-05,BESCOM electricity bill,CAT009,Bills,Expense,887.19,UPI,Y,2025,Q2,5,May,2025-05
+TXN0188,USR001,2025-05-05,Weekend cafe hangout,CAT012,Entertainment,Expense,897.05,Cash,N,2025,Q2,5,May,2025-05
+TXN0205,USR003,2025-05-05,Monthly flat rent transfer,CAT006,Rent,Expense,16500.0,Net Banking,Y,2025,Q2,5,May,2025-05
+TXN0200,USR002,2025-05-06,Amazon electronics accessory,CAT010,Shopping,Expense,2102.58,Credit Card,N,2025,Q2,5,May,2025-05
+TXN0184,USR001,2025-05-07,Petrol fuel refill,CAT008,Travel,Expense,1469.93,Credit Card,Y,2025,Q2,5,May,2025-05
+TXN0192,USR002,2025-05-07,Water and gas utility bill,CAT009,Bills,Expense,1596.05,UPI,Y,2025,Q2,5,May,2025-05
+TXN0199,USR002,2025-05-07,Ola cab to railway station,CAT008,Travel,Expense,1438.92,Credit Card,Y,2025,Q2,5,May,2025-05
+TXN0194,USR002,2025-05-08,Zomato lunch combo,CAT007,Food,Expense,606.66,UPI,Y,2025,Q2,5,May,2025-05
+TXN0212,USR003,2025-05-08,Metro smart card recharge,CAT008,Travel,Expense,1148.91,Cash,Y,2025,Q2,5,May,2025-05
+TXN0182,USR001,2025-05-09,Blinkit fresh vegetables,CAT007,Food,Expense,494.56,UPI,Y,2025,Q2,5,May,2025-05
+TXN0213,USR003,2025-05-09,Metro smart card recharge,CAT008,Travel,Expense,3099.69,Debit Card,Y,2025,Q2,5,May,2025-05
+TXN0176,USR001,2025-05-10,Monthly family allowance,CAT003,Scholarship,Income,6000.0,Net Banking,N,2025,Q2,5,May,2025-05
+TXN0179,USR001,2025-05-10,Fresh fruits and dairy,CAT007,Food,Expense,859.14,UPI,Y,2025,Q2,5,May,2025-05
+TXN0186,USR001,2025-05-10,Petrol fuel refill,CAT008,Travel,Expense,1670.32,UPI,Y,2025,Q2,5,May,2025-05
+TXN0207,USR003,2025-05-10,Cafe coffee with friends,CAT007,Food,Expense,865.92,Credit Card,Y,2025,Q2,5,May,2025-05
+TXN0208,USR003,2025-05-10,Local supermarket snacks,CAT007,Food,Expense,1615.42,UPI,Y,2025,Q2,5,May,2025-05
+TXN0217,USR003,2025-05-10,Protein supplement tub,CAT014,Personal Care,Expense,1526.53,Debit Card,N,2025,Q2,5,May,2025-05
+TXN0181,USR001,2025-05-11,Udupi breakfast,CAT007,Food,Expense,906.04,Credit Card,Y,2025,Q2,5,May,2025-05
+TXN0216,USR003,2025-05-11,Concert pass booking,CAT012,Entertainment,Expense,1285.42,Credit Card,N,2025,Q2,5,May,2025-05
+TXN0206,USR003,2025-05-13,Electricity and maintenance,CAT009,Bills,Expense,1379.05,UPI,Y,2025,Q2,5,May,2025-05
+TXN0197,USR002,2025-05-14,Ola cab to railway station,CAT008,Travel,Expense,2412.65,Credit Card,Y,2025,Q2,5,May,2025-05
+TXN0211,USR003,2025-05-14,IRCTC train ticket booking,CAT008,Travel,Expense,1191.14,Credit Card,Y,2025,Q2,5,May,2025-05
+TXN0196,USR002,2025-05-15,Local supermarket snacks,CAT007,Food,Expense,1295.55,UPI,Y,2025,Q2,5,May,2025-05
+TXN0210,USR003,2025-05-16,Local supermarket snacks,CAT007,Food,Expense,1487.68,UPI,Y,2025,Q2,5,May,2025-05
+TXN0180,USR001,2025-05-17,Udupi breakfast,CAT007,Food,Expense,669.84,UPI,Y,2025,Q2,5,May,2025-05
+TXN0190,USR002,2025-05-17,Weekend SQL tutoring fee,CAT002,Freelance,Income,7570.0,UPI,N,2025,Q2,5,May,2025-05
+TXN0214,USR003,2025-05-17,Diwali gift shopping,CAT010,Shopping,Expense,2549.52,Debit Card,N,2025,Q2,5,May,2025-05
+TXN0185,USR001,2025-05-19,Ola cab to railway station,CAT008,Travel,Expense,888.06,Cash,Y,2025,Q2,5,May,2025-05
+TXN0201,USR002,2025-05-19,Technical reference book,CAT011,Education,Expense,2664.19,UPI,Y,2025,Q2,5,May,2025-05
+TXN0195,USR002,2025-05-20,Cafe coffee with friends,CAT007,Food,Expense,1127.97,UPI,Y,2025,Q2,5,May,2025-05
+TXN0187,USR001,2025-05-23,Flipkart shoes purchase,CAT010,Shopping,Expense,1411.99,Credit Card,N,2025,Q2,5,May,2025-05
+TXN0209,USR003,2025-05-23,BigBasket grocery haul,CAT007,Food,Expense,1837.46,Debit Card,Y,2025,Q2,5,May,2025-05
+TXN0215,USR003,2025-05-24,Workshop registration fee,CAT011,Education,Expense,2431.14,Net Banking,Y,2025,Q2,5,May,2025-05
+TXN0193,USR002,2025-05-26,Cafe coffee with friends,CAT007,Food,Expense,711.47,Debit Card,Y,2025,Q2,5,May,2025-05
+TXN0203,USR002,2025-05-26,Eye checkup and glasses,CAT013,Healthcare,Expense,1282.02,Debit Card,Y,2025,Q2,5,May,2025-05
+TXN0202,USR002,2025-05-28,Bowling alley outing,CAT012,Entertainment,Expense,988.21,UPI,N,2025,Q2,5,May,2025-05
+TXN0198,USR002,2025-05-31,Uber office commute,CAT008,Travel,Expense,1061.54,Cash,Y,2025,Q2,5,May,2025-05
+TXN0220,USR001,2025-06-01,PG accommodation rent,CAT006,Rent,Expense,7500.0,UPI,Y,2025,Q2,6,Jun,2025-06
+TXN0226,USR001,2025-06-01,Chai and samosa break,CAT007,Food,Expense,503.87,UPI,Y,2025,Q2,6,Jun,2025-06
+TXN0248,USR003,2025-06-01,Monthly salary credit,CAT001,Salary,Income,68000.0,Net Banking,Y,2025,Q2,6,Jun,2025-06
+TXN0218,USR001,2025-06-02,Internship stipend credit,CAT001,Salary,Income,22000.0,Net Banking,Y,2025,Q2,6,Jun,2025-06
+TXN0234,USR002,2025-06-03,Monthly salary credit,CAT001,Salary,Income,54000.0,Net Banking,Y,2025,Q2,6,Jun,2025-06
+TXN0236,USR002,2025-06-03,Monthly flat rent transfer,CAT006,Rent,Expense,14000.0,UPI,Y,2025,Q2,6,Jun,2025-06
+TXN0255,USR003,2025-06-03,Cafe coffee with friends,CAT007,Food,Expense,831.87,Cash,Y,2025,Q2,6,Jun,2025-06
+TXN0250,USR003,2025-06-04,Monthly flat rent transfer,CAT006,Rent,Expense,16500.0,UPI,Y,2025,Q2,6,Jun,2025-06
+TXN0241,USR002,2025-06-05,Local supermarket snacks,CAT007,Food,Expense,1428.03,Debit Card,Y,2025,Q2,6,Jun,2025-06
+TXN0245,USR002,2025-06-05,Uber office commute,CAT008,Travel,Expense,1486.67,UPI,Y,2025,Q2,6,Jun,2025-06
+TXN0252,USR003,2025-06-05,Bills expense entry,CAT009,Bills,Expense,1609.88,UPI,Y,2025,Q2,6,Jun,2025-06
+TXN0259,USR003,2025-06-06,Amazon electronics accessory,CAT010,Shopping,Expense,4446.66,UPI,N,2025,Q2,6,Jun,2025-06
+TXN0251,USR003,2025-06-08,Water and gas utility bill,CAT009,Bills,Expense,2316.91,UPI,Y,2025,Q2,6,Jun,2025-06
+TXN0256,USR003,2025-06-08,Local supermarket snacks,CAT007,Food,Expense,1627.89,Cash,Y,2025,Q2,6,Jun,2025-06
+TXN0233,USR001,2025-06-10,Skincare essentials,CAT014,Personal Care,Expense,781.3,Debit Card,N,2025,Q2,6,Jun,2025-06
+TXN0246,USR002,2025-06-11,Backpack replacement,CAT010,Shopping,Expense,4701.45,UPI,N,2025,Q2,6,Jun,2025-06
+TXN0238,USR002,2025-06-12,Google One cloud storage,CAT009,Bills,Expense,2105.48,UPI,Y,2025,Q2,6,Jun,2025-06
+TXN0253,USR003,2025-06-12,BigBasket grocery haul,CAT007,Food,Expense,1050.26,UPI,Y,2025,Q2,6,Jun,2025-06
+TXN0219,USR001,2025-06-13,Data cleaning freelance invoice,CAT002,Freelance,Income,3100.0,UPI,N,2025,Q2,6,Jun,2025-06
+TXN0240,USR002,2025-06-13,Fresh fruits and dairy,CAT007,Food,Expense,1667.11,Credit Card,Y,2025,Q2,6,Jun,2025-06
+TXN0261,USR003,2025-06-13,Stand-up comedy show ticket,CAT012,Entertainment,Expense,1201.58,UPI,N,2025,Q2,6,Jun,2025-06
+TXN0232,USR001,2025-06-14,Dental checkup visit,CAT013,Healthcare,Expense,1340.91,Cash,Y,2025,Q2,6,Jun,2025-06
+TXN0243,USR002,2025-06-15,Zomato lunch combo,CAT007,Food,Expense,1761.29,UPI,Y,2025,Q2,6,Jun,2025-06
+TXN0257,USR003,2025-06-15,Ola cab to railway station,CAT008,Travel,Expense,865.22,UPI,Y,2025,Q2,6,Jun,2025-06
+TXN0229,USR001,2025-06-17,Festival clothes shopping,CAT010,Shopping,Expense,2141.22,UPI,N,2025,Q2,6,Jun,2025-06
+TXN0237,USR002,2025-06-17,Water and gas utility bill,CAT009,Bills,Expense,1966.73,Credit Card,Y,2025,Q2,6,Jun,2025-06
+TXN0221,USR001,2025-06-18,BESCOM electricity bill,CAT009,Bills,Expense,924.2,UPI,Y,2025,Q2,6,Jun,2025-06
+TXN0223,USR001,2025-06-18,DMart monthly groceries,CAT007,Food,Expense,415.44,Debit Card,Y,2025,Q2,6,Jun,2025-06
+TXN0230,USR001,2025-06-18,Semester tuition installment,CAT011,Education,Expense,3266.66,Debit Card,Y,2025,Q2,6,Jun,2025-06
+TXN0242,USR002,2025-06-19,Udupi breakfast,CAT007,Food,Expense,639.37,Cash,Y,2025,Q2,6,Jun,2025-06
+TXN0254,USR003,2025-06-19,Fresh fruits and dairy,CAT007,Food,Expense,1471.16,Credit Card,Y,2025,Q2,6,Jun,2025-06
+TXN0262,USR003,2025-06-19,Dental checkup visit,CAT013,Healthcare,Expense,2310.71,Cash,Y,2025,Q2,6,Jun,2025-06
+TXN0222,USR001,2025-06-20,Netflix & Spotify bundle,CAT009,Bills,Expense,794.92,UPI,Y,2025,Q2,6,Jun,2025-06
+TXN0225,USR001,2025-06-20,Blinkit fresh vegetables,CAT007,Food,Expense,1050.35,Credit Card,Y,2025,Q2,6,Jun,2025-06
+TXN0235,USR002,2025-06-22,Index fund redemption gain,CAT004,Investment Return,Income,2962.71,Net Banking,N,2025,Q2,6,Jun,2025-06
+TXN0263,USR003,2025-06-22,Protein supplement tub,CAT014,Personal Care,Expense,1861.97,UPI,N,2025,Q2,6,Jun,2025-06
+TXN0224,USR001,2025-06-23,Local supermarket snacks,CAT007,Food,Expense,608.95,UPI,Y,2025,Q2,6,Jun,2025-06
+TXN0247,USR002,2025-06-23,Protein supplement tub,CAT014,Personal Care,Expense,916.66,Debit Card,N,2025,Q2,6,Jun,2025-06
+TXN0231,USR001,2025-06-24,BookMyShow weekend show,CAT012,Entertainment,Expense,813.47,Cash,N,2025,Q2,6,Jun,2025-06
+TXN0239,USR002,2025-06-24,Local supermarket snacks,CAT007,Food,Expense,515.47,Credit Card,Y,2025,Q2,6,Jun,2025-06
+TXN0244,USR002,2025-06-24,Rapido bike taxi,CAT008,Travel,Expense,1195.33,UPI,Y,2025,Q2,6,Jun,2025-06
+TXN0249,USR003,2025-06-24,Mutual fund dividend credit,CAT004,Investment Return,Income,2413.3,Net Banking,N,2025,Q2,6,Jun,2025-06
+TXN0260,USR003,2025-06-24,Oracle SQL exam fee,CAT011,Education,Expense,2436.16,UPI,Y,2025,Q2,6,Jun,2025-06
+TXN0227,USR001,2025-06-27,Uber office commute,CAT008,Travel,Expense,469.35,UPI,Y,2025,Q2,6,Jun,2025-06
+TXN0228,USR001,2025-06-27,Rapido bike taxi,CAT008,Travel,Expense,382.51,UPI,Y,2025,Q2,6,Jun,2025-06
+TXN0258,USR003,2025-06-29,Intercity Volvo bus ticket,CAT008,Travel,Expense,1775.22,Cash,Y,2025,Q2,6,Jun,2025-06
+TXN0278,USR001,2025-07-01,Skincare essentials,CAT014,Personal Care,Expense,764.88,UPI,N,2025,Q3,7,Jul,2025-07
+TXN0279,USR002,2025-07-02,Monthly salary credit,CAT001,Salary,Income,54000.0,Net Banking,Y,2025,Q3,7,Jul,2025-07
+TXN0285,USR002,2025-07-02,Swiggy dinner order,CAT007,Food,Expense,625.01,UPI,Y,2025,Q3,7,Jul,2025-07
+TXN0293,USR003,2025-07-02,Monthly salary credit,CAT001,Salary,Income,68000.0,Net Banking,Y,2025,Q3,7,Jul,2025-07
+TXN0295,USR003,2025-07-02,Monthly flat rent transfer,CAT006,Rent,Expense,16500.0,UPI,Y,2025,Q3,7,Jul,2025-07
+TXN0264,USR001,2025-07-03,Salary income entry,CAT001,Salary,Income,22000.0,Net Banking,Y,2025,Q3,7,Jul,2025-07
+TXN0267,USR001,2025-07-03,PG accommodation rent,CAT006,Rent,Expense,7500.0,Net Banking,Y,2025,Q3,7,Jul,2025-07
+TXN0271,USR001,2025-07-03,College canteen lunch,CAT007,Food,Expense,851.7,UPI,Y,2025,Q3,7,Jul,2025-07
+TXN0280,USR002,2025-07-03,Monthly flat rent transfer,CAT006,Rent,Expense,14000.0,UPI,Y,2025,Q3,7,Jul,2025-07
+TXN0305,USR003,2025-07-03,Bowling alley outing,CAT012,Entertainment,Expense,856.86,UPI,N,2025,Q3,7,Jul,2025-07
+TXN0286,USR002,2025-07-04,Blinkit fresh vegetables,CAT007,Food,Expense,1188.94,Cash,Y,2025,Q3,7,Jul,2025-07
+TXN0296,USR003,2025-07-05,BESCOM electricity bill,CAT009,Bills,Expense,1589.63,Credit Card,Y,2025,Q3,7,Jul,2025-07
+TXN0301,USR003,2025-07-05,Ola cab to railway station,CAT008,Travel,Expense,2326.35,Debit Card,Y,2025,Q3,7,Jul,2025-07
+TXN0276,USR001,2025-07-06,Coursera monthly subscription,CAT011,Education,Expense,4717.71,UPI,Y,2025,Q3,7,Jul,2025-07
+TXN0272,USR001,2025-07-07,DMart monthly groceries,CAT007,Food,Expense,590.29,Credit Card,Y,2025,Q3,7,Jul,2025-07
+TXN0291,USR002,2025-07-07,Bowling alley outing,CAT012,Entertainment,Expense,1619.94,UPI,N,2025,Q3,7,Jul,2025-07
+TXN0299,USR003,2025-07-08,Udupi breakfast,CAT007,Food,Expense,1970.1,Credit Card,Y,2025,Q3,7,Jul,2025-07
+TXN0265,USR001,2025-07-11,Monthly family allowance,CAT003,Scholarship,Income,6000.0,Net Banking,N,2025,Q3,7,Jul,2025-07
+TXN0273,USR001,2025-07-12,Ola cab to railway station,CAT008,Travel,Expense,997.2,Debit Card,Y,2025,Q3,7,Jul,2025-07
+TXN0304,USR003,2025-07-12,Udemy Data Analytics course,CAT011,Education,Expense,1675.26,Debit Card,Y,2025,Q3,7,Jul,2025-07
+TXN0268,USR001,2025-07-13,Netflix & Spotify bundle,CAT009,Bills,Expense,517.07,Credit Card,Y,2025,Q3,7,Jul,2025-07
+TXN0294,USR003,2025-07-13,Data cleaning freelance invoice,CAT002,Freelance,Income,6900.0,Net Banking,N,2025,Q3,7,Jul,2025-07
+TXN0270,USR001,2025-07-15,Swiggy dinner order,CAT007,Food,Expense,502.37,UPI,Y,2025,Q3,7,Jul,2025-07
+TXN0287,USR002,2025-07-15,IRCTC train ticket booking,CAT008,Travel,Expense,722.27,Credit Card,Y,2025,Q3,7,Jul,2025-07
+TXN0306,USR003,2025-07-15,Health insurance premium,CAT013,Healthcare,Expense,2367.16,UPI,Y,2025,Q3,7,Jul,2025-07
+TXN0266,USR001,2025-07-16,Weekend SQL tutoring fee,CAT002,Freelance,Income,6150.0,UPI,N,2025,Q3,7,Jul,2025-07
+TXN0281,USR002,2025-07-16,BESCOM electricity bill,CAT009,Bills,Expense,1572.42,Net Banking,Y,2025,Q3,7,Jul,2025-07
+TXN0298,USR003,2025-07-18,Blinkit fresh vegetables,CAT007,Food,Expense,1999.78,UPI,Y,2025,Q3,7,Jul,2025-07
+TXN0300,USR003,2025-07-20,Swiggy dinner order,CAT007,Food,Expense,1926.9,UPI,Y,2025,Q3,7,Jul,2025-07
+TXN0283,USR002,2025-07-21,Zomato lunch combo,CAT007,Food,Expense,1365.12,UPI,Y,2025,Q3,7,Jul,2025-07
+TXN0277,USR001,2025-07-22,Bowling alley outing,CAT012,Entertainment,Expense,879.07,Cash,N,2025,Q3,7,Jul,2025-07
+TXN0292,USR002,2025-07-22,Dental checkup visit,CAT013,Healthcare,Expense,1497.91,Debit Card,Y,2025,Q3,7,Jul,2025-07
+TXN0284,USR002,2025-07-23,College canteen lunch,CAT007,Food,Expense,1146.4,UPI,Y,2025,Q3,7,Jul,2025-07
+TXN0290,USR002,2025-07-23,Oracle SQL exam fee,CAT011,Education,Expense,4331.84,Credit Card,Y,2025,Q3,7,Jul,2025-07
+TXN0297,USR003,2025-07-26,Cafe coffee with friends,CAT007,Food,Expense,2281.21,UPI,Y,2025,Q3,7,Jul,2025-07
+TXN0303,USR003,2025-07-26,Home essentials order,CAT010,Shopping,Expense,3240.72,UPI,N,2025,Q3,7,Jul,2025-07
+TXN0274,USR001,2025-07-27,Intercity Volvo bus ticket,CAT008,Travel,Expense,495.49,Cash,Y,2025,Q3,7,Jul,2025-07
+TXN0275,USR001,2025-07-28,Decathlon sportswear,CAT010,Shopping,Expense,1399.45,Debit Card,N,2025,Q3,7,Jul,2025-07
+TXN0302,USR003,2025-07-28,Metro smart card recharge,CAT008,Travel,Expense,807.55,UPI,Y,2025,Q3,7,Jul,2025-07
+TXN0269,USR001,2025-07-29,Fresh fruits and dairy,CAT007,Food,Expense,765.8,UPI,Y,2025,Q3,7,Jul,2025-07
+TXN0282,USR002,2025-07-29,Chai and samosa break,CAT007,Food,Expense,487.54,UPI,Y,2025,Q3,7,Jul,2025-07
+TXN0289,USR002,2025-07-29,Backpack replacement,CAT010,Shopping,Expense,3925.12,UPI,N,2025,Q3,7,Jul,2025-07
+TXN0307,USR003,2025-07-30,Laundry and dry cleaning,CAT014,Personal Care,Expense,1566.15,UPI,N,2025,Q3,7,Jul,2025-07
+TXN0288,USR002,2025-07-31,BMTC monthly bus pass,CAT008,Travel,Expense,1616.77,Credit Card,Y,2025,Q3,7,Jul,2025-07
+TXN0308,USR001,2025-08-01,Internship stipend credit,CAT001,Salary,Income,22000.0,Net Banking,Y,2025,Q3,8,Aug,2025-08
+TXN0326,USR002,2025-08-01,Monthly flat rent transfer,CAT006,Rent,Expense,14000.0,Net Banking,Y,2025,Q3,8,Aug,2025-08
+TXN0349,USR003,2025-08-01,IRCTC train ticket booking,CAT008,Travel,Expense,816.67,UPI,Y,2025,Q3,8,Aug,2025-08
+TXN0323,USR001,2025-08-02,Skincare essentials,CAT014,Personal Care,Expense,833.71,Cash,N,2025,Q3,8,Aug,2025-08
+TXN0324,USR002,2025-08-02,Monthly salary credit,CAT001,Salary,Income,54000.0,Net Banking,Y,2025,Q3,8,Aug,2025-08
+TXN0340,USR003,2025-08-02,Monthly salary credit,CAT001,Salary,Income,68000.0,Net Banking,Y,2025,Q3,8,Aug,2025-08
+TXN0342,USR003,2025-08-03,Monthly flat rent transfer,CAT006,Rent,Expense,16500.0,UPI,Y,2025,Q3,8,Aug,2025-08
+TXN0347,USR003,2025-08-03,Udupi breakfast,CAT007,Food,Expense,1412.0,UPI,Y,2025,Q3,8,Aug,2025-08
+TXN0309,USR001,2025-08-04,PG accommodation rent,CAT006,Rent,Expense,7500.0,Net Banking,Y,2025,Q3,8,Aug,2025-08
+TXN0332,USR002,2025-08-05,Fresh fruits and dairy,CAT007,Food,Expense,1103.74,Debit Card,Y,2025,Q3,8,Aug,2025-08
+TXN0336,USR002,2025-08-05,Stationery and notebooks,CAT011,Education,Expense,2809.94,Debit Card,Y,2025,Q3,8,Aug,2025-08
+TXN0331,USR002,2025-08-06,DMart monthly groceries,CAT007,Food,Expense,1025.36,UPI,Y,2025,Q3,8,Aug,2025-08
+TXN0334,USR002,2025-08-06,IRCTC train ticket booking,CAT008,Travel,Expense,1190.49,UPI,Y,2025,Q3,8,Aug,2025-08
+TXN0327,USR002,2025-08-08,Electricity and maintenance,CAT009,Bills,Expense,1306.27,UPI,Y,2025,Q3,8,Aug,2025-08
+TXN0351,USR003,2025-08-08,Backpack replacement,CAT010,Shopping,Expense,5076.77,UPI,N,2025,Q3,8,Aug,2025-08
+TXN0311,USR001,2025-08-09,BESCOM electricity bill,CAT009,Bills,Expense,589.66,UPI,Y,2025,Q3,8,Aug,2025-08
+TXN0318,USR001,2025-08-09,IRCTC train ticket booking,CAT008,Travel,Expense,540.48,Cash,Y,2025,Q3,8,Aug,2025-08
+TXN0352,USR003,2025-08-11,BookMyShow weekend show,CAT012,Entertainment,Expense,1216.49,UPI,N,2025,Q3,8,Aug,2025-08
+TXN0354,USR003,2025-08-12,Skincare essentials,CAT014,Personal Care,Expense,1776.99,Cash,N,2025,Q3,8,Aug,2025-08
+TXN0343,USR003,2025-08-13,Jio mobile recharge,CAT009,Bills,Expense,1790.47,UPI,Y,2025,Q3,8,Aug,2025-08
+TXN0313,USR001,2025-08-14,Zomato lunch combo,CAT007,Food,Expense,697.81,Credit Card,Y,2025,Q3,8,Aug,2025-08
+TXN0316,USR001,2025-08-14,Udupi breakfast,CAT007,Food,Expense,1029.18,Cash,Y,2025,Q3,8,Aug,2025-08
+TXN0325,USR002,2025-08-14,Data cleaning freelance invoice,CAT002,Freelance,Income,7810.0,Net Banking,N,2025,Q3,8,Aug,2025-08
+TXN0320,USR001,2025-08-15,Workshop registration fee,CAT011,Education,Expense,3131.11,Debit Card,Y,2025,Q3,8,Aug,2025-08
+TXN0350,USR003,2025-08-15,IRCTC train ticket booking,CAT008,Travel,Expense,2263.08,UPI,Y,2025,Q3,8,Aug,2025-08
+TXN0319,USR001,2025-08-16,Amazon electronics accessory,CAT010,Shopping,Expense,2088.81,Credit Card,N,2025,Q3,8,Aug,2025-08
+TXN0333,USR002,2025-08-17,Petrol fuel refill,CAT008,Travel,Expense,657.61,UPI,Y,2025,Q3,8,Aug,2025-08
+TXN0338,USR002,2025-08-17,Apollo pharmacy medicines,CAT013,Healthcare,Expense,1702.66,UPI,Y,2025,Q3,8,Aug,2025-08
+TXN0353,USR003,2025-08-17,Eye checkup and glasses,CAT013,Healthcare,Expense,1830.59,UPI,Y,2025,Q3,8,Aug,2025-08
+TXN0321,USR001,2025-08-18,Concert pass booking,CAT012,Entertainment,Expense,1118.02,Credit Card,N,2025,Q3,8,Aug,2025-08
+TXN0328,USR002,2025-08-18,Electricity and maintenance,CAT009,Bills,Expense,976.16,Net Banking,Y,2025,Q3,8,Aug,2025-08
+TXN0344,USR003,2025-08-18,Airtel broadband bill,CAT009,Bills,Expense,894.12,UPI,Y,2025,Q3,8,Aug,2025-08
+TXN0310,USR001,2025-08-19,BESCOM electricity bill,CAT009,Bills,Expense,471.88,Credit Card,Y,2025,Q3,8,Aug,2025-08
+TXN0339,USR002,2025-08-19,Protein supplement tub,CAT014,Personal Care,Expense,1278.22,UPI,N,2025,Q3,8,Aug,2025-08
+TXN0312,USR001,2025-08-20,Chai and samosa break,CAT007,Food,Expense,589.83,UPI,Y,2025,Q3,8,Aug,2025-08
+TXN0337,USR002,2025-08-20,Bowling alley outing,CAT012,Entertainment,Expense,1207.22,UPI,N,2025,Q3,8,Aug,2025-08
+TXN0314,USR001,2025-08-21,Fresh fruits and dairy,CAT007,Food,Expense,358.99,Cash,Y,2025,Q3,8,Aug,2025-08
+TXN0341,USR003,2025-08-21,Freelance Python script project,CAT002,Freelance,Income,8090.0,Net Banking,N,2025,Q3,8,Aug,2025-08
+TXN0329,USR002,2025-08-22,College canteen lunch,CAT007,Food,Expense,1431.67,UPI,Y,2025,Q3,8,Aug,2025-08
+TXN0348,USR003,2025-08-23,Fresh fruits and dairy,CAT007,Food,Expense,1623.21,UPI,Y,2025,Q3,8,Aug,2025-08
+TXN0317,USR001,2025-08-24,Uber office commute,CAT008,Travel,Expense,610.3,UPI,Y,2025,Q3,8,Aug,2025-08
+TXN0330,USR002,2025-08-25,College canteen lunch,CAT007,Food,Expense,902.9,Debit Card,Y,2025,Q3,8,Aug,2025-08
+TXN0345,USR003,2025-08-27,Fresh fruits and dairy,CAT007,Food,Expense,1487.29,Cash,Y,2025,Q3,8,Aug,2025-08
+TXN0315,USR001,2025-08-28,Blinkit fresh vegetables,CAT007,Food,Expense,737.47,UPI,Y,2025,Q3,8,Aug,2025-08
+TXN0322,USR001,2025-08-28,Eye checkup and glasses,CAT013,Healthcare,Expense,1279.01,Cash,Y,2025,Q3,8,Aug,2025-08
+TXN0346,USR003,2025-08-28,Food expense entry,CAT007,Food,Expense,691.5,UPI,Y,2025,Q3,8,Aug,2025-08
+TXN0335,USR002,2025-08-31,Amazon electronics accessory,CAT010,Shopping,Expense,2638.03,Debit Card,N,2025,Q3,8,Aug,2025-08
+TXN0355,USR001,2025-09-01,Internship stipend credit,CAT001,Salary,Income,22000.0,Net Banking,Y,2025,Q3,9,Sep,2025-09
+TXN0358,USR001,2025-09-01,PG accommodation rent,CAT006,Rent,Expense,7500.0,Net Banking,Y,2025,Q3,9,Sep,2025-09
+TXN0385,USR003,2025-09-01,Monthly salary credit,CAT001,Salary,Income,68000.0,Net Banking,Y,2025,Q3,9,Sep,2025-09
+TXN0374,USR002,2025-09-02,Fresh fruits and dairy,CAT007,Food,Expense,1468.35,UPI,Y,2025,Q3,9,Sep,2025-09
+TXN0390,USR003,2025-09-02,BigBasket grocery haul,CAT007,Food,Expense,1807.49,UPI,Y,2025,Q3,9,Sep,2025-09
+TXN0366,USR001,2025-09-03,BMTC monthly bus pass,CAT008,Travel,Expense,1078.92,UPI,Y,2025,Q3,9,Sep,2025-09
+TXN0370,USR002,2025-09-03,Monthly salary credit,CAT001,Salary,Income,54000.0,Net Banking,Y,2025,Q3,9,Sep,2025-09
+TXN0380,USR002,2025-09-03,Ola cab to railway station,CAT008,Travel,Expense,1566.26,Credit Card,Y,2025,Q3,9,Sep,2025-09
+TXN0375,USR002,2025-09-04,Chai and samosa break,CAT007,Food,Expense,548.87,Credit Card,Y,2025,Q3,9,Sep,2025-09
+TXN0398,USR003,2025-09-04,Concert pass booking,CAT012,Entertainment,Expense,1592.6,UPI,N,2025,Q3,9,Sep,2025-09
+TXN0372,USR002,2025-09-05,Monthly flat rent transfer,CAT006,Rent,Expense,14000.0,Net Banking,Y,2025,Q3,9,Sep,2025-09
+TXN0377,USR002,2025-09-05,Udupi breakfast,CAT007,Food,Expense,1354.05,UPI,Y,2025,Q3,9,Sep,2025-09
+TXN0388,USR003,2025-09-05,Monthly flat rent transfer,CAT006,Rent,Expense,16500.0,Net Banking,Y,2025,Q3,9,Sep,2025-09
+TXN0356,USR001,2025-09-06,Monthly family allowance,CAT003,Scholarship,Income,6000.0,Net Banking,N,2025,Q3,9,Sep,2025-09
+TXN0365,USR001,2025-09-10,Uber office commute,CAT008,Travel,Expense,586.01,Credit Card,Y,2025,Q3,9,Sep,2025-09
+TXN0389,USR003,2025-09-10,Bills expense entry,CAT009,Bills,Expense,1329.53,Credit Card,Y,2025,Q3,9,Sep,2025-09
+TXN0361,USR001,2025-09-11,Fresh fruits and dairy,CAT007,Food,Expense,1061.39,UPI,Y,2025,Q3,9,Sep,2025-09
+TXN0381,USR002,2025-09-11,Flipkart shoes purchase,CAT010,Shopping,Expense,3659.18,UPI,N,2025,Q3,9,Sep,2025-09
+TXN0383,USR002,2025-09-12,Dental checkup visit,CAT013,Healthcare,Expense,1496.02,UPI,Y,2025,Q3,9,Sep,2025-09
+TXN0395,USR003,2025-09-13,BMTC monthly bus pass,CAT008,Travel,Expense,1106.14,Cash,Y,2025,Q3,9,Sep,2025-09
+TXN0373,USR002,2025-09-14,Water and gas utility bill,CAT009,Bills,Expense,1122.85,UPI,Y,2025,Q3,9,Sep,2025-09
+TXN0364,USR001,2025-09-15,Local supermarket snacks,CAT007,Food,Expense,308.71,UPI,Y,2025,Q3,9,Sep,2025-09
+TXN0391,USR003,2025-09-15,Cafe coffee with friends,CAT007,Food,Expense,1804.67,UPI,Y,2025,Q3,9,Sep,2025-09
+TXN0392,USR003,2025-09-15,Blinkit fresh vegetables,CAT007,Food,Expense,1855.91,UPI,Y,2025,Q3,9,Sep,2025-09
+TXN0397,USR003,2025-09-15,Semester tuition installment,CAT011,Education,Expense,2196.52,Credit Card,Y,2025,Q3,9,Sep,2025-09
+TXN0362,USR001,2025-09-16,Local supermarket snacks,CAT007,Food,Expense,610.3,UPI,Y,2025,Q3,9,Sep,2025-09
+TXN0368,USR001,2025-09-16,Gaming top-up credit,CAT012,Entertainment,Expense,576.6,UPI,N,2025,Q3,9,Sep,2025-09
+TXN0384,USR002,2025-09-16,Salon haircut and grooming,CAT014,Personal Care,Expense,1547.67,UPI,N,2025,Q3,9,Sep,2025-09
+TXN0382,USR002,2025-09-17,PVR movie tickets,CAT012,Entertainment,Expense,1612.39,Credit Card,N,2025,Q3,9,Sep,2025-09
+TXN0399,USR003,2025-09-17,Routine blood test lab,CAT013,Healthcare,Expense,1992.43,Credit Card,Y,2025,Q3,9,Sep,2025-09
+TXN0363,USR001,2025-09-19,Swiggy dinner order,CAT007,Food,Expense,904.47,UPI,Y,2025,Q3,9,Sep,2025-09
+TXN0359,USR001,2025-09-20,Water and gas utility bill,CAT009,Bills,Expense,837.57,Credit Card,Y,2025,Q3,9,Sep,2025-09
+TXN0357,USR001,2025-09-21,Weekend SQL tutoring fee,CAT002,Freelance,Income,2850.0,UPI,N,2025,Q3,9,Sep,2025-09
+TXN0379,USR002,2025-09-22,BMTC monthly bus pass,CAT008,Travel,Expense,1488.54,UPI,Y,2025,Q3,9,Sep,2025-09
+TXN0394,USR003,2025-09-22,Intercity Volvo bus ticket,CAT008,Travel,Expense,953.66,UPI,Y,2025,Q3,9,Sep,2025-09
+TXN0376,USR002,2025-09-24,Fresh fruits and dairy,CAT007,Food,Expense,876.22,Debit Card,Y,2025,Q3,9,Sep,2025-09
+TXN0386,USR003,2025-09-24,Freelance Python script project,CAT002,Freelance,Income,7100.0,UPI,N,2025,Q3,9,Sep,2025-09
+TXN0367,USR001,2025-09-26,Myntra apparel order,CAT010,Shopping,Expense,1855.6,UPI,N,2025,Q3,9,Sep,2025-09
+TXN0393,USR003,2025-09-26,Local supermarket snacks,CAT007,Food,Expense,1078.76,Cash,Y,2025,Q3,9,Sep,2025-09
+TXN0396,USR003,2025-09-26,Flipkart shoes purchase,CAT010,Shopping,Expense,4972.58,Debit Card,N,2025,Q3,9,Sep,2025-09
+TXN0371,USR002,2025-09-27,Index fund redemption gain,CAT004,Investment Return,Income,1340.91,Net Banking,N,2025,Q3,9,Sep,2025-09
+TXN0400,USR003,2025-09-27,Protein supplement tub,CAT014,Personal Care,Expense,1782.4,Debit Card,N,2025,Q3,9,Sep,2025-09
+TXN0387,USR003,2025-09-28,FD quarterly interest,CAT004,Investment Return,Income,3708.95,Net Banking,N,2025,Q3,9,Sep,2025-09
+TXN0360,USR001,2025-09-29,Cafe coffee with friends,CAT007,Food,Expense,809.44,UPI,Y,2025,Q3,9,Sep,2025-09
+TXN0369,USR001,2025-09-29,First aid and vitamins,CAT013,Healthcare,Expense,510.24,UPI,Y,2025,Q3,9,Sep,2025-09
+TXN0378,USR002,2025-09-30,Udupi breakfast,CAT007,Food,Expense,1445.42,UPI,Y,2025,Q3,9,Sep,2025-09
+TXN0413,USR001,2025-10-01,IRCTC train ticket booking,CAT008,Travel,Expense,660.97,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0438,USR003,2025-10-01,Monthly salary credit,CAT001,Salary,Income,68000.0,Net Banking,Y,2025,Q4,10,Oct,2025-10
+TXN0440,USR003,2025-10-01,Monthly flat rent transfer,CAT006,Rent,Expense,16500.0,Net Banking,Y,2025,Q4,10,Oct,2025-10
+TXN0401,USR001,2025-10-02,Internship stipend credit,CAT001,Salary,Income,22000.0,Net Banking,Y,2025,Q4,10,Oct,2025-10
+TXN0422,USR002,2025-10-02,Monthly flat rent transfer,CAT006,Rent,Expense,14000.0,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0427,USR002,2025-10-02,Fresh fruits and dairy,CAT007,Food,Expense,2091.85,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0403,USR001,2025-10-03,PG accommodation rent,CAT006,Rent,Expense,7500.0,Net Banking,Y,2025,Q4,10,Oct,2025-10
+TXN0407,USR001,2025-10-03,Swiggy dinner order,CAT007,Food,Expense,302.2,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0420,USR002,2025-10-03,Monthly salary credit,CAT001,Salary,Income,54000.0,Net Banking,Y,2025,Q4,10,Oct,2025-10
+TXN0433,USR002,2025-10-03,Decathlon sportswear,CAT010,Shopping,Expense,4861.57,UPI,N,2025,Q4,10,Oct,2025-10
+TXN0449,USR003,2025-10-03,Intercity Volvo bus ticket,CAT008,Travel,Expense,1076.7,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0450,USR003,2025-10-03,IRCTC train ticket booking,CAT008,Travel,Expense,2344.5,Credit Card,Y,2025,Q4,10,Oct,2025-10
+TXN0455,USR003,2025-10-03,Monthly gym membership,CAT014,Personal Care,Expense,1430.1,UPI,N,2025,Q4,10,Oct,2025-10
+TXN0411,USR001,2025-10-04,Intercity Volvo bus ticket,CAT008,Travel,Expense,830.63,Credit Card,Y,2025,Q4,10,Oct,2025-10
+TXN0445,USR003,2025-10-04,Swiggy dinner order,CAT007,Food,Expense,1167.38,Credit Card,Y,2025,Q4,10,Oct,2025-10
+TXN0406,USR001,2025-10-05,Local supermarket snacks,CAT007,Food,Expense,986.11,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0453,USR003,2025-10-05,BookMyShow weekend show,CAT012,Entertainment,Expense,1270.74,Credit Card,N,2025,Q4,10,Oct,2025-10
+TXN0404,USR001,2025-10-08,Electricity and maintenance,CAT009,Bills,Expense,587.78,Net Banking,Y,2025,Q4,10,Oct,2025-10
+TXN0417,USR001,2025-10-08,Weekend cafe hangout,CAT012,Entertainment,Expense,450.12,Credit Card,N,2025,Q4,10,Oct,2025-10
+TXN0405,USR001,2025-10-09,Airtel broadband bill,CAT009,Bills,Expense,596.91,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0431,USR002,2025-10-09,Uber office commute,CAT008,Travel,Expense,2142.96,Credit Card,Y,2025,Q4,10,Oct,2025-10
+TXN0442,USR003,2025-10-09,Netflix & Spotify bundle,CAT009,Bills,Expense,1554.35,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0409,USR001,2025-10-10,Blinkit fresh vegetables,CAT007,Food,Expense,407.07,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0424,USR002,2025-10-11,BESCOM electricity bill,CAT009,Bills,Expense,793.81,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0428,USR002,2025-10-12,BigBasket grocery haul,CAT007,Food,Expense,764.06,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0454,USR003,2025-10-12,Doctor consultation fee,CAT013,Healthcare,Expense,2264.24,Credit Card,Y,2025,Q4,10,Oct,2025-10
+TXN0444,USR003,2025-10-13,Udupi breakfast,CAT007,Food,Expense,1761.77,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0446,USR003,2025-10-13,Chai and samosa break,CAT007,Food,Expense,1697.17,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0410,USR001,2025-10-14,Fresh fruits and dairy,CAT007,Food,Expense,344.27,Credit Card,Y,2025,Q4,10,Oct,2025-10
+TXN0402,USR001,2025-10-15,Data cleaning freelance invoice,CAT002,Freelance,Income,4270.0,UPI,N,2025,Q4,10,Oct,2025-10
+TXN0416,USR001,2025-10-15,Technical reference book,CAT011,Education,Expense,3815.85,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0435,USR002,2025-10-15,Semester tuition installment,CAT011,Education,Expense,2121.57,Credit Card,Y,2025,Q4,10,Oct,2025-10
+TXN0441,USR003,2025-10-16,Jio mobile recharge,CAT009,Bills,Expense,1163.47,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0412,USR001,2025-10-17,Petrol fuel refill,CAT008,Travel,Expense,379.81,Credit Card,Y,2025,Q4,10,Oct,2025-10
+TXN0408,USR001,2025-10-18,Cafe coffee with friends,CAT007,Food,Expense,1123.61,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0451,USR003,2025-10-18,Festival clothes shopping,CAT010,Shopping,Expense,8449.37,Debit Card,N,2025,Q4,10,Oct,2025-10
+TXN0423,USR002,2025-10-19,BESCOM electricity bill,CAT009,Bills,Expense,813.1,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0432,USR002,2025-10-20,Rapido bike taxi,CAT008,Travel,Expense,806.8,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0434,USR002,2025-10-20,Backpack replacement,CAT010,Shopping,Expense,4774.46,Credit Card,N,2025,Q4,10,Oct,2025-10
+TXN0419,USR001,2025-10-21,Salon haircut and grooming,CAT014,Personal Care,Expense,516.2,Debit Card,N,2025,Q4,10,Oct,2025-10
+TXN0426,USR002,2025-10-21,Blinkit fresh vegetables,CAT007,Food,Expense,605.92,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0414,USR001,2025-10-22,Amazon electronics accessory,CAT010,Shopping,Expense,2984.34,UPI,N,2025,Q4,10,Oct,2025-10
+TXN0437,USR002,2025-10-22,Salon haircut and grooming,CAT014,Personal Care,Expense,1401.1,Debit Card,N,2025,Q4,10,Oct,2025-10
+TXN0430,USR002,2025-10-23,Intercity Volvo bus ticket,CAT008,Travel,Expense,1007.48,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0447,USR003,2025-10-23,Local supermarket snacks,CAT007,Food,Expense,2283.22,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0448,USR003,2025-10-23,Intercity Volvo bus ticket,CAT008,Travel,Expense,2121.75,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0452,USR003,2025-10-23,Flipkart shoes purchase,CAT010,Shopping,Expense,9440.07,Debit Card,N,2025,Q4,10,Oct,2025-10
+TXN0418,USR001,2025-10-25,Dental checkup visit,CAT013,Healthcare,Expense,1089.1,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0443,USR003,2025-10-25,Zomato lunch combo,CAT007,Food,Expense,1427.36,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0421,USR002,2025-10-27,Diwali festive bonus,CAT005,Bonus,Income,12000.0,Net Banking,N,2025,Q4,10,Oct,2025-10
+TXN0425,USR002,2025-10-27,Chai and samosa break,CAT007,Food,Expense,1467.69,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0439,USR003,2025-10-27,Diwali festive bonus,CAT005,Bonus,Income,18000.0,Net Banking,N,2025,Q4,10,Oct,2025-10
+TXN0429,USR002,2025-10-29,BigBasket grocery haul,CAT007,Food,Expense,1877.95,UPI,Y,2025,Q4,10,Oct,2025-10
+TXN0415,USR001,2025-10-31,Myntra apparel order,CAT010,Shopping,Expense,2802.13,Credit Card,N,2025,Q4,10,Oct,2025-10
+TXN0436,USR002,2025-10-31,PVR movie tickets,CAT012,Entertainment,Expense,2586.3,UPI,N,2025,Q4,10,Oct,2025-10
+TXN0473,USR002,2025-11-01,Monthly salary credit,CAT001,Salary,Income,54000.0,Net Banking,Y,2025,Q4,11,Nov,2025-11
+TXN0474,USR002,2025-11-02,Monthly flat rent transfer,CAT006,Rent,Expense,14000.0,Net Banking,Y,2025,Q4,11,Nov,2025-11
+TXN0487,USR003,2025-11-02,Monthly salary credit,CAT001,Salary,Income,68000.0,Net Banking,Y,2025,Q4,11,Nov,2025-11
+TXN0456,USR001,2025-11-03,Internship stipend credit,CAT001,Salary,Income,23500.0,Net Banking,Y,2025,Q4,11,Nov,2025-11
+TXN0469,USR001,2025-11-04,Udemy Data Analytics course,CAT011,Education,Expense,4452.79,Debit Card,Y,2025,Q4,11,Nov,2025-11
+TXN0479,USR002,2025-11-04,Swiggy dinner order,CAT007,Food,Expense,986.25,UPI,Y,2025,Q4,11,Nov,2025-11
+TXN0488,USR003,2025-11-04,Monthly flat rent transfer,CAT006,Rent,Expense,16500.0,Net Banking,Y,2025,Q4,11,Nov,2025-11
+TXN0492,USR003,2025-11-04,BigBasket grocery haul,CAT007,Food,Expense,910.48,UPI,Y,2025,Q4,11,Nov,2025-11
+TXN0458,USR001,2025-11-05,PG accommodation rent,CAT006,Rent,Expense,7500.0,Net Banking,Y,2025,Q4,11,Nov,2025-11
+TXN0461,USR001,2025-11-05,BigBasket grocery haul,CAT007,Food,Expense,477.14,UPI,Y,2025,Q4,11,Nov,2025-11
+TXN0485,USR002,2025-11-05,Technical reference book,CAT011,Education,Expense,1910.48,Net Banking,Y,2025,Q4,11,Nov,2025-11
+TXN0495,USR003,2025-11-05,IRCTC train ticket booking,CAT008,Travel,Expense,695.27,Debit Card,Y,2025,Q4,11,Nov,2025-11
+TXN0496,USR003,2025-11-05,Rapido bike taxi,CAT008,Travel,Expense,1518.92,UPI,Y,2025,Q4,11,Nov,2025-11
+TXN0463,USR001,2025-11-06,Udupi breakfast,CAT007,Food,Expense,598.08,Debit Card,Y,2025,Q4,11,Nov,2025-11
+TXN0481,USR002,2025-11-06,IRCTC train ticket booking,CAT008,Travel,Expense,1796.67,Cash,Y,2025,Q4,11,Nov,2025-11
+TXN0497,USR003,2025-11-06,Backpack replacement,CAT010,Shopping,Expense,7775.45,Debit Card,N,2025,Q4,11,Nov,2025-11
+TXN0459,USR001,2025-11-07,Water and gas utility bill,CAT009,Bills,Expense,947.31,UPI,Y,2025,Q4,11,Nov,2025-11
+TXN0482,USR002,2025-11-07,Rapido bike taxi,CAT008,Travel,Expense,1584.36,UPI,Y,2025,Q4,11,Nov,2025-11
+TXN0472,USR001,2025-11-08,Protein supplement tub,CAT014,Personal Care,Expense,496.15,UPI,N,2025,Q4,11,Nov,2025-11
+TXN0457,USR001,2025-11-09,Monthly family allowance,CAT003,Scholarship,Income,6000.0,Net Banking,N,2025,Q4,11,Nov,2025-11
+TXN0498,USR003,2025-11-10,Decathlon sportswear,CAT010,Shopping,Expense,8657.39,UPI,N,2025,Q4,11,Nov,2025-11
+TXN0475,USR002,2025-11-11,Jio mobile recharge,CAT009,Bills,Expense,1234.25,Net Banking,Y,2025,Q4,11,Nov,2025-11
+TXN0476,USR002,2025-11-11,Udupi breakfast,CAT007,Food,Expense,2090.67,Debit Card,Y,2025,Q4,11,Nov,2025-11
+TXN0477,USR002,2025-11-12,Chai and samosa break,CAT007,Food,Expense,775.38,UPI,Y,2025,Q4,11,Nov,2025-11
+TXN0484,USR002,2025-11-13,Diwali gift shopping,CAT010,Shopping,Expense,3493.09,Debit Card,N,2025,Q4,11,Nov,2025-11
+TXN0500,USR003,2025-11-14,Health insurance premium,CAT013,Healthcare,Expense,1110.53,UPI,Y,2025,Q4,11,Nov,2025-11
+TXN0478,USR002,2025-11-15,Zomato lunch combo,CAT007,Food,Expense,1114.41,UPI,Y,2025,Q4,11,Nov,2025-11
+TXN0471,USR001,2025-11-16,Eye checkup and glasses,CAT013,Healthcare,Expense,1158.18,Debit Card,Y,2025,Q4,11,Nov,2025-11
+TXN0483,USR002,2025-11-16,Festival clothes shopping,CAT010,Shopping,Expense,6007.17,UPI,N,2025,Q4,11,Nov,2025-11
+TXN0499,USR003,2025-11-16,Stand-up comedy show ticket,CAT012,Entertainment,Expense,1678.59,UPI,N,2025,Q4,11,Nov,2025-11
+TXN0464,USR001,2025-11-17,College canteen lunch,CAT007,Food,Expense,520.22,Cash,Y,2025,Q4,11,Nov,2025-11
+TXN0490,USR003,2025-11-17,Local supermarket snacks,CAT007,Food,Expense,793.38,Credit Card,Y,2025,Q4,11,Nov,2025-11
+TXN0494,USR003,2025-11-17,BigBasket grocery haul,CAT007,Food,Expense,1060.0,UPI,Y,2025,Q4,11,Nov,2025-11
+TXN0466,USR001,2025-11-18,Uber office commute,CAT008,Travel,Expense,532.63,UPI,Y,2025,Q4,11,Nov,2025-11
+TXN0493,USR003,2025-11-18,Udupi breakfast,CAT007,Food,Expense,2733.14,Credit Card,Y,2025,Q4,11,Nov,2025-11
+TXN0467,USR001,2025-11-19,Flipkart shoes purchase,CAT010,Shopping,Expense,2177.08,Credit Card,N,2025,Q4,11,Nov,2025-11
+TXN0480,USR002,2025-11-20,BigBasket grocery haul,CAT007,Food,Expense,1231.47,UPI,Y,2025,Q4,11,Nov,2025-11
+TXN0491,USR003,2025-11-20,Fresh fruits and dairy,CAT007,Food,Expense,1231.33,UPI,Y,2025,Q4,11,Nov,2025-11
+TXN0465,USR001,2025-11-21,Ola cab to railway station,CAT008,Travel,Expense,490.33,UPI,Y,2025,Q4,11,Nov,2025-11
+TXN0470,USR001,2025-11-21,BookMyShow weekend show,CAT012,Entertainment,Expense,794.2,Credit Card,N,2025,Q4,11,Nov,2025-11
+TXN0489,USR003,2025-11-22,Airtel broadband bill,CAT009,Bills,Expense,1357.69,UPI,Y,2025,Q4,11,Nov,2025-11
+TXN0460,USR001,2025-11-27,Chai and samosa break,CAT007,Food,Expense,424.05,UPI,Y,2025,Q4,11,Nov,2025-11
+TXN0462,USR001,2025-11-27,Zomato lunch combo,CAT007,Food,Expense,1156.53,UPI,Y,2025,Q4,11,Nov,2025-11
+TXN0486,USR002,2025-11-28,Monthly gym membership,CAT014,Personal Care,Expense,1136.69,UPI,N,2025,Q4,11,Nov,2025-11
+TXN0468,USR001,2025-11-29,Decathlon sportswear,CAT010,Shopping,Expense,3661.3,Debit Card,N,2025,Q4,11,Nov,2025-11
+TXN0520,USR002,2025-12-01,Monthly salary credit,CAT001,Salary,Income,54000.0,Net Banking,Y,2025,Q4,12,Dec,2025-12
+TXN0524,USR002,2025-12-01,Monthly flat rent transfer,CAT006,Rent,Expense,14000.0,UPI,Y,2025,Q4,12,Dec,2025-12
+TXN0508,USR001,2025-12-02,DMart monthly groceries,CAT007,Food,Expense,1025.48,UPI,Y,2025,Q4,12,Dec,2025-12
+TXN0517,USR001,2025-12-02,Concert pass booking,CAT012,Entertainment,Expense,534.21,Cash,N,2025,Q4,12,Dec,2025-12
+TXN0501,USR001,2025-12-03,Salary income entry,CAT001,Salary,Income,22000.0,Net Banking,Y,2025,Q4,12,Dec,2025-12
+TXN0539,USR003,2025-12-03,Monthly salary credit,CAT001,Salary,Income,68000.0,Net Banking,Y,2025,Q4,12,Dec,2025-12
+TXN0543,USR003,2025-12-03,Monthly flat rent transfer,CAT006,Rent,Expense,16500.0,Net Banking,Y,2025,Q4,12,Dec,2025-12
+TXN0503,USR001,2025-12-05,PG accommodation rent,CAT006,Rent,Expense,7500.0,Net Banking,Y,2025,Q4,12,Dec,2025-12
+TXN0544,USR003,2025-12-05,Jio mobile recharge,CAT009,Bills,Expense,1738.0,Net Banking,Y,2025,Q4,12,Dec,2025-12
+TXN0510,USR001,2025-12-06,Local supermarket snacks,CAT007,Food,Expense,607.62,Cash,Y,2025,Q4,12,Dec,2025-12
+TXN0545,USR003,2025-12-06,Netflix & Spotify bundle,CAT009,Bills,Expense,1702.47,UPI,Y,2025,Q4,12,Dec,2025-12
+TXN0556,USR003,2025-12-06,Semester tuition installment,CAT011,Education,Expense,2426.25,Net Banking,Y,2025,Q4,12,Dec,2025-12
+TXN0505,USR001,2025-12-08,Airtel broadband bill,CAT009,Bills,Expense,545.71,UPI,Y,2025,Q4,12,Dec,2025-12
+TXN0512,USR001,2025-12-08,Travel expense entry,CAT008,Travel,Expense,769.57,Credit Card,Y,2025,Q4,12,Dec,2025-12
+TXN0519,USR001,2025-12-09,Laundry and dry cleaning,CAT014,Personal Care,Expense,785.37,Cash,N,2025,Q4,12,Dec,2025-12
+TXN0513,USR001,2025-12-10,Ola cab to railway station,CAT008,Travel,Expense,815.43,Credit Card,Y,2025,Q4,12,Dec,2025-12
+TXN0536,USR002,2025-12-11,Flipkart shoes purchase,CAT010,Shopping,Expense,5235.26,UPI,N,2025,Q4,12,Dec,2025-12
+TXN0537,USR002,2025-12-11,Stand-up comedy show ticket,CAT012,Entertainment,Expense,714.79,UPI,N,2025,Q4,12,Dec,2025-12
+TXN0555,USR003,2025-12-11,Diwali gift shopping,CAT010,Shopping,Expense,3067.3,Credit Card,N,2025,Q4,12,Dec,2025-12
+TXN0511,USR001,2025-12-12,Ola cab to railway station,CAT008,Travel,Expense,980.65,Credit Card,Y,2025,Q4,12,Dec,2025-12
+TXN0553,USR003,2025-12-12,Uber office commute,CAT008,Travel,Expense,2664.8,Cash,Y,2025,Q4,12,Dec,2025-12
+TXN0540,USR003,2025-12-13,Weekend SQL tutoring fee,CAT002,Freelance,Income,8150.0,UPI,N,2025,Q4,12,Dec,2025-12
+TXN0506,USR001,2025-12-14,Blinkit fresh vegetables,CAT007,Food,Expense,711.59,UPI,Y,2025,Q4,12,Dec,2025-12
+TXN0557,USR003,2025-12-14,Bowling alley outing,CAT012,Entertainment,Expense,1112.91,Credit Card,N,2025,Q4,12,Dec,2025-12
+TXN0521,USR002,2025-12-15,Weekend SQL tutoring fee,CAT002,Freelance,Income,9800.0,Net Banking,N,2025,Q4,12,Dec,2025-12
+TXN0534,USR002,2025-12-15,Intercity Volvo bus ticket,CAT008,Travel,Expense,1764.37,Debit Card,Y,2025,Q4,12,Dec,2025-12
+TXN0514,USR001,2025-12-16,Decathlon sportswear,CAT010,Shopping,Expense,2618.53,UPI,N,2025,Q4,12,Dec,2025-12
+TXN0516,USR001,2025-12-16,Workshop registration fee,CAT011,Education,Expense,3505.12,Debit Card,Y,2025,Q4,12,Dec,2025-12
+TXN0551,USR003,2025-12-16,Petrol fuel refill,CAT008,Travel,Expense,2728.36,Debit Card,Y,2025,Q4,12,Dec,2025-12
+TXN0504,USR001,2025-12-17,Airtel broadband bill,CAT009,Bills,Expense,700.83,Credit Card,Y,2025,Q4,12,Dec,2025-12
+TXN0535,USR002,2025-12-17,Diwali gift shopping,CAT010,Shopping,Expense,2536.8,Credit Card,N,2025,Q4,12,Dec,2025-12
+TXN0528,USR002,2025-12-19,Blinkit fresh vegetables,CAT007,Food,Expense,701.03,UPI,Y,2025,Q4,12,Dec,2025-12
+TXN0533,USR002,2025-12-19,Uber office commute,CAT008,Travel,Expense,931.2,Cash,Y,2025,Q4,12,Dec,2025-12
+TXN0526,USR002,2025-12-20,Water and gas utility bill,CAT009,Bills,Expense,1685.03,Net Banking,Y,2025,Q4,12,Dec,2025-12
+TXN0550,USR003,2025-12-20,Udupi breakfast,CAT007,Food,Expense,1603.57,UPI,Y,2025,Q4,12,Dec,2025-12
+TXN0552,USR003,2025-12-20,Uber office commute,CAT008,Travel,Expense,3124.02,UPI,Y,2025,Q4,12,Dec,2025-12
+TXN0518,USR001,2025-12-21,Dental checkup visit,CAT013,Healthcare,Expense,1503.05,Credit Card,Y,2025,Q4,12,Dec,2025-12
+TXN0527,USR002,2025-12-21,Swiggy dinner order,CAT007,Food,Expense,1118.1,Cash,Y,2025,Q4,12,Dec,2025-12
+TXN0538,USR002,2025-12-21,Protein supplement tub,CAT014,Personal Care,Expense,1210.95,Debit Card,N,2025,Q4,12,Dec,2025-12
+TXN0509,USR001,2025-12-22,Local supermarket snacks,CAT007,Food,Expense,852.28,UPI,Y,2025,Q4,12,Dec,2025-12
+TXN0525,USR002,2025-12-22,Airtel broadband bill,CAT009,Bills,Expense,887.47,UPI,Y,2025,Q4,12,Dec,2025-12
+TXN0546,USR003,2025-12-22,Chai and samosa break,CAT007,Food,Expense,976.44,Debit Card,Y,2025,Q4,12,Dec,2025-12
+TXN0522,USR002,2025-12-23,Mutual fund dividend credit,CAT004,Investment Return,Income,4458.66,Net Banking,N,2025,Q4,12,Dec,2025-12
+TXN0541,USR003,2025-12-23,FD quarterly interest,CAT004,Investment Return,Income,3444.23,Net Banking,N,2025,Q4,12,Dec,2025-12
+TXN0502,USR001,2025-12-24,Weekend SQL tutoring fee,CAT002,Freelance,Income,6450.0,UPI,N,2025,Q4,12,Dec,2025-12
+TXN0523,USR002,2025-12-24,Quarterly performance bonus,CAT005,Bonus,Income,10000.0,Net Banking,N,2025,Q4,12,Dec,2025-12
+TXN0532,USR002,2025-12-24,Ola cab to railway station,CAT008,Travel,Expense,1383.99,Debit Card,Y,2025,Q4,12,Dec,2025-12
+TXN0542,USR003,2025-12-25,Quarterly performance bonus,CAT005,Bonus,Income,8000.0,Net Banking,N,2025,Q4,12,Dec,2025-12
+TXN0547,USR003,2025-12-25,College canteen lunch,CAT007,Food,Expense,2522.89,Credit Card,Y,2025,Q4,12,Dec,2025-12
+TXN0531,USR002,2025-12-27,BigBasket grocery haul,CAT007,Food,Expense,605.41,Credit Card,Y,2025,Q4,12,Dec,2025-12
+TXN0554,USR003,2025-12-27,Home essentials order,CAT010,Shopping,Expense,2889.63,UPI,N,2025,Q4,12,Dec,2025-12
+TXN0530,USR002,2025-12-29,DMart monthly groceries,CAT007,Food,Expense,855.12,Debit Card,Y,2025,Q4,12,Dec,2025-12
+TXN0507,USR001,2025-12-30,Local supermarket snacks,CAT007,Food,Expense,1064.22,Cash,Y,2025,Q4,12,Dec,2025-12
+TXN0515,USR001,2025-12-30,Festival clothes shopping,CAT010,Shopping,Expense,2333.07,Credit Card,N,2025,Q4,12,Dec,2025-12
+TXN0529,USR002,2025-12-30,Swiggy dinner order,CAT007,Food,Expense,1841.61,Cash,Y,2025,Q4,12,Dec,2025-12
+TXN0548,USR003,2025-12-31,College canteen lunch,CAT007,Food,Expense,1993.82,UPI,Y,2025,Q4,12,Dec,2025-12
+TXN0549,USR003,2025-12-31,DMart monthly groceries,CAT007,Food,Expense,1106.28,UPI,Y,2025,Q4,12,Dec,2025-12

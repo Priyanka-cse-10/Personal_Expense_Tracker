@@ -1,0 +1,17 @@
+transaction_id,user_id,transaction_date,description,category_name,transaction_type,amount,payment_method,rejection_reason
+TXN8001,USR001,2025-03-14,Corrupted negative food bill,Food,Expense,-450.0,UPI,Amount must be > 0 (-450.0)
+TXN8002,USR002,2025-04-02,Zero amount entry,Travel,Expense,0.0,Cash,Amount must be > 0 (0.0)
+TXN8003,USR003,2025-05-19,Non-numeric amount error,Shopping,Expense,,Credit Card,Missing or non-numeric amount (nan)
+TXN8004,USR001,2025-02-30,Impossible calendar date,Food,Expense,320.0,UPI,Missing or invalid date (2025-02-30)
+TXN8005,USR002,not-a-date,Unparseable date string,Bills,Expense,1200.0,Net Banking,Missing or invalid date (not-a-date)
+TXN8006,USR999,2025-06-11,Unknown user account,Food,Expense,650.0,UPI,Invalid/unknown user_id (USR999)
+TXN8007,USR003,2025-07-08,Invalid transaction type,Shopping,Refund,1500.0,Credit Card,Invalid transaction_type (Refund)
+TXN8008,USR001,2025-08-21,Missing amount field,Education,Expense,,Debit Card,Missing or non-numeric amount (nan)
+TXN8009,USR002,,Missing transaction date,Healthcare,Expense,980.0,UPI,Missing or invalid date (nan)
+TXN8010,USR003,2025-09-15,Salary tagged as Expense,Salary,Expense,68000.0,Net Banking,Category 'Salary' expects 'Income' but got 'Expense'
+TXN8011,USR001,2025-10-05,Food tagged as Income,Food,Income,540.0,UPI,Category 'Food' expects 'Expense' but got 'Income'
+TXN8012,USR002,2025-11-12,Extreme typo amount outlier,Food,Expense,9500000.0,UPI,"Outlier amount exceeds INR 500,000 (9,500,000.00)"
+TXN8013,USR001,2025-01-22,Negative salary entry,Salary,Income,-22000.0,Net Banking,Amount must be > 0 (-22000.0)
+TXN8014,USR003,2025-06-29,Blank amount text,Travel,Expense,abc,Cash,Missing or non-numeric amount (abc)
+TXN8015,USR002,2025-12-03,Unrecognized category,Crypto Gamble,Expense,4000.0,UPI,Unrecognized category_name (Crypto Gamble)
+TXN8016,USR888,2025-04-17,Orphan user ID record,Bills,Expense,890.0,Net Banking,Invalid/unknown user_id (USR888)

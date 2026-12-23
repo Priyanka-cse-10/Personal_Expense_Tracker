@@ -1,0 +1,15 @@
+category_id,category_name,transaction_type,description,is_essential
+CAT001,Salary,Income,Monthly salary or internship stipend,Y
+CAT002,Freelance,Income,"Freelance gigs, tutoring, and project payouts",N
+CAT003,Scholarship,Income,Academic scholarship or family allowance,N
+CAT004,Investment Return,Income,"Dividends, FD interest, and mutual fund returns",N
+CAT005,Bonus,Income,"Performance bonus, festive bonus, and cashback",N
+CAT006,Rent,Expense,"PG accommodation, hostel fee, or apartment rent",Y
+CAT007,Food,Expense,"Groceries, mess food, restaurants, and food delivery",Y
+CAT008,Travel,Expense,"Metro, bus, fuel, cab rides, and intercity trips",Y
+CAT009,Bills,Expense,"Electricity, broadband, mobile recharge, and subscriptions",Y
+CAT010,Shopping,Expense,"Clothing, gadgets, accessories, and online orders",N
+CAT011,Education,Expense,"Tuition, online courses, books, and certification fees",Y
+CAT012,Entertainment,Expense,"Movies, concerts, streaming, gaming, and outings",N
+CAT013,Healthcare,Expense,"Doctor visits, medicines, lab tests, and health insurance",Y
+CAT014,Personal Care,Expense,"Gym membership, grooming, and wellness expenses",N

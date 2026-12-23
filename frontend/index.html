@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Expense Tracker &amp; Budget Dashboard</title>
+  <meta name="description" content="Interactive personal expense tracker, budgeting tool, and financial analytics dashboard built with HTML, CSS, JavaScript, and Chart.js." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">₹</div>
+        <div class="brand-text">
+          <span class="brand-name">FinTrack</span>
+          <span class="brand-sub">Expense &amp; Budget</span>
+        </div>
+        <button class="icon-btn mobile-close" id="closeSidebarBtn" aria-label="Close navigation">&times;</button>
+      </div>
+
+      <nav class="nav-menu">
+        <button class="nav-item active" data-view="dashboard">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+          <span>Dashboard</span>
+        </button>
+        <button class="nav-item" data-view="add">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>
+          <span>Add Entry</span>
+        </button>
+        <button class="nav-item" data-view="transactions">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+          <span>Transactions</span>
+          <span class="nav-badge" id="txnCountBadge">0</span>
+        </button>
+        <button class="nav-item" data-view="budget">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-9-9v9z"/><path d="M15.5 3.5A9 9 0 0 1 20.5 8.5L15.5 8.5z"/></svg>
+          <span>Monthly Budget</span>
+        </button>
+        <button class="nav-item" data-view="categories">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82Z"/><circle cx="7" cy="7" r="1.5"/></svg>
+          <span>Categories</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="data-status-card">
+          <div class="status-dot"></div>
+          <div>
+            <div class="status-title">Local Storage Synced</div>
+            <div class="status-sub">Oracle SQL API ready</div>
+          </div>
+        </div>
+        <button class="btn btn-outline btn-sm btn-full" id="exportCsvBtn">Export Cleaned CSV</button>
+        <button class="btn btn-ghost btn-sm btn-full" id="resetDataBtn">Reset Demo Data</button>
+      </div>
+    </aside>
+
+    <!-- Backdrop for Mobile Sidebar -->
+    <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+    <!-- Main Workspace -->
+    <div class="main-area">
+      <!-- Sticky Top Bar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn mobile-menu-btn" id="openSidebarBtn" aria-label="Open navigation">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          </button>
+          <div>
+            <h1 class="page-title" id="pageTitle">Financial Overview</h1>
+            <p class="page-subtitle" id="pageSubtitle">Track daily income, expenses, savings, and monthly budgets (INR)</p>
+          </div>
+        </div>
+
+        <div class="topbar-right">
+          <label class="filter-pill">
+            <span class="pill-label">User</span>
+            <select id="globalUserFilter" aria-label="Filter by user">
+              <option value="ALL">All Users</option>
+            </select>
+          </label>
+          <label class="filter-pill">
+            <span class="pill-label">Period</span>
+            <select id="globalMonthFilter" aria-label="Filter by month">
+              <option value="ALL">FY 2025 (All Months)</option>
+            </select>
+          </label>
+          <button class="btn btn-primary" id="quickAddBtn">+ Quick Add</button>
+        </div>
+      </header>
+
+      <!-- Views Container -->
+      <main class="content">
+        <!-- ===================== VIEW 1: DASHBOARD ===================== -->
+        <section class="view-section active" id="view-dashboard">
+          <!-- KPI Cards Row -->
+          <div class="kpi-grid">
+            <article class="kpi-card kpi-income">
+              <div class="kpi-head">
+                <span class="kpi-label">Total Income</span>
+                <span class="kpi-icon" aria-hidden="true">↗</span>
+              </div>
+              <div class="kpi-value" id="kpiTotalIncome">₹0</div>
+              <div class="kpi-meta" id="kpiIncomeMeta">0 income transactions</div>
+            </article>
+
+            <article class="kpi-card kpi-expense">
+              <div class="kpi-head">
+                <span class="kpi-label">Total Expenses</span>
+                <span class="kpi-icon" aria-hidden="true">↘</span>
+              </div>
+              <div class="kpi-value" id="kpiTotalExpenses">₹0</div>
+              <div class="kpi-meta" id="kpiExpenseMeta">0 expense transactions</div>
+            </article>
+
+            <article class="kpi-card kpi-savings">
+              <div class="kpi-head">
+                <span class="kpi-label">Total Savings</span>
+                <span class="kpi-icon" aria-hidden="true">₹</span>
+              </div>
+              <div class="kpi-value" id="kpiTotalSavings">₹0</div>
+              <div class="kpi-meta" id="kpiSavingsMeta">Savings rate: 0.0%</div>
+            </article>
+
+            <article class="kpi-card kpi-budget">
+              <div class="kpi-head">
+                <span class="kpi-label">Remaining Budget</span>
+                <span class="kpi-icon" aria-hidden="true">◎</span>
+              </div>
+              <div class="kpi-value" id="kpiRemainingBudget">₹0</div>
+              <div class="kpi-meta">
+                <span id="kpiBudgetMeta">Utilization: 0.0%</span>
+                <div class="mini-progress">
+                  <div class="mini-progress-bar" id="kpiBudgetBar"></div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Primary Charts Grid -->
+          <div class="charts-grid">
+            <article class="card chart-card chart-wide">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Income vs. Expense</h2>
+                  <p class="card-desc">Monthly cash inflow compared against total spending</p>
+                </div>
+                <span class="chip chip-blue">Bar Chart</span>
+              </div>
+              <div class="chart-wrap">
+                <canvas id="incomeExpenseChart"></canvas>
+              </div>
+            </article>
+
+            <article class="card chart-card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Category-Wise Expenses</h2>
+                  <p class="card-desc">Share of spending by category</p>
+                </div>
+                <span class="chip chip-teal">Pie Chart</span>
+              </div>
+              <div class="chart-wrap chart-wrap-pie">
+                <canvas id="categoryPieChart"></canvas>
+              </div>
+            </article>
+
+            <article class="card chart-card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Monthly Spending Trend</h2>
+                  <p class="card-desc">Actual monthly expenses vs. budget ceiling</p>
+                </div>
+                <span class="chip chip-amber">Trend</span>
+              </div>
+              <div class="chart-wrap">
+                <canvas id="spendingTrendChart"></canvas>
+              </div>
+            </article>
+
+            <article class="card chart-card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Savings Trend</h2>
+                  <p class="card-desc">Net monthly savings trajectory</p>
+                </div>
+                <span class="chip chip-green">Savings</span>
+              </div>
+              <div class="chart-wrap">
+                <canvas id="savingsTrendChart"></canvas>
+              </div>
+            </article>
+          </div>
+
+          <!-- Bottom Insights & Recent Transactions -->
+          <div class="split-grid">
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Smart Spending Insights</h2>
+                  <p class="card-desc">Auto-calculated from currently filtered transactions</p>
+                </div>
+              </div>
+              <div class="insights-list" id="dashboardInsights"></div>
+            </article>
+
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Recent Transactions</h2>
+                  <p class="card-desc">Latest 6 entries matching active filters</p>
+                </div>
+                <button class="btn btn-outline btn-sm" id="viewAllTxnBtn">View All</button>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table compact">
+                  <thead>
+                    <tr>
+                      <th>Date</th>
+                      <th>Description</th>
+                      <th>Category</th>
+                      <th class="text-right">Amount</th>
+                    </tr>
+                  </thead>
+                  <tbody id="recentTxnBody"></tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===================== VIEW 2: ADD INCOME / EXPENSE ===================== -->
+        <section class="view-section" id="view-add">
+          <div class="forms-grid">
+            <!-- Add Income Form -->
+            <article class="card form-card form-income-accent">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Add Income</h2>
+                  <p class="card-desc">Record salary, stipend, freelance payouts, scholarships, or returns</p>
+                </div>
+                <span class="chip chip-green">Income (+)</span>
+              </div>
+              <form id="addIncomeForm" class="entry-form" autocomplete="off">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="incUser">User Account</label>
+                    <select id="incUser" required></select>
+                  </div>
+                  <div class="form-group">
+                    <label for="incDate">Date</label>
+                    <input type="date" id="incDate" required />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="incDesc">Description</label>
+                  <input type="text" id="incDesc" placeholder="e.g., Monthly salary credit or freelance invoice" maxlength="160" required />
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="incCategory">Category</label>
+                    <select id="incCategory" required></select>
+                  </div>
+                  <div class="form-group">
+                    <label for="incAmount">Amount (₹)</label>
+                    <input type="number" id="incAmount" min="1" max="500000" step="0.01" placeholder="e.g., 25000" required />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="incPayment">Payment Method</label>
+                  <select id="incPayment" required>
+                    <option value="Net Banking">Net Banking</option>
+                    <option value="UPI">UPI</option>
+                    <option value="Debit Card">Debit Card</option>
+                    <option value="Credit Card">Credit Card</option>
+                    <option value="Cash">Cash</option>
+                  </select>
+                </div>
+                <button type="submit" class="btn btn-success btn-full">Save Income Transaction</button>
+              </form>
+            </article>
+
+            <!-- Add Expense Form -->
+            <article class="card form-card form-expense-accent">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Add Expense</h2>
+                  <p class="card-desc">Record daily spending across Food, Travel, Shopping, Bills, and more</p>
+                </div>
+                <span class="chip chip-red">Expense (-)</span>
+              </div>
+              <form id="addExpenseForm" class="entry-form" autocomplete="off">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="expUser">User Account</label>
+                    <select id="expUser" required></select>
+                  </div>
+                  <div class="form-group">
+                    <label for="expDate">Date</label>
+                    <input type="date" id="expDate" required />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="expDesc">Description</label>
+                  <input type="text" id="expDesc" placeholder="e.g., Swiggy dinner order or metro card recharge" maxlength="160" required />
+                </div>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="expCategory">Category</label>
+                    <select id="expCategory" required></select>
+                  </div>
+                  <div class="form-group">
+                    <label for="expAmount">Amount (₹)</label>
+                    <input type="number" id="expAmount" min="1" max="500000" step="0.01" placeholder="e.g., 650" required />
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="expPayment">Payment Method</label>
+                  <select id="expPayment" required>
+                    <option value="UPI">UPI</option>
+                    <option value="Credit Card">Credit Card</option>
+                    <option value="Debit Card">Debit Card</option>
+                    <option value="Net Banking">Net Banking</option>
+                    <option value="Cash">Cash</option>
+                  </select>
+                </div>
+                <button type="submit" class="btn btn-danger btn-full">Save Expense Transaction</button>
+              </form>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===================== VIEW 3: TRANSACTION HISTORY ===================== -->
+        <section class="view-section" id="view-transactions">
+          <article class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Transaction History</h2>
+                <p class="card-desc">Search, filter, edit, delete, or export all recorded transactions</p>
+              </div>
+              <span class="chip chip-blue" id="filteredCountLabel">0 records</span>
+            </div>
+
+            <!-- Filter Toolbar -->
+            <div class="toolbar">
+              <input type="search" id="txnSearchInput" class="search-input" placeholder="Search description, ID, or category..." aria-label="Search transactions" />
+              <select id="txnTypeFilter" aria-label="Filter by type">
+                <option value="ALL">All Types</option>
+                <option value="Income">Income</option>
+                <option value="Expense">Expense</option>
+              </select>
+              <select id="txnCategoryFilter" aria-label="Filter by category">
+                <option value="ALL">All Categories</option>
+              </select>
+              <select id="txnPaymentFilter" aria-label="Filter by payment method">
+                <option value="ALL">All Payments</option>
+                <option value="UPI">UPI</option>
+                <option value="Credit Card">Credit Card</option>
+                <option value="Debit Card">Debit Card</option>
+                <option value="Net Banking">Net Banking</option>
+                <option value="Cash">Cash</option>
+              </select>
+              <select id="txnSortSelect" aria-label="Sort transactions">
+                <option value="date_desc">Date: Newest First</option>
+                <option value="date_asc">Date: Oldest First</option>
+                <option value="amount_desc">Amount: High to Low</option>
+                <option value="amount_asc">Amount: Low to High</option>
+              </select>
+              <button class="btn btn-outline btn-sm" id="clearFiltersBtn">Clear</button>
+            </div>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Date</th>
+                    <th>User</th>
+                    <th>Description</th>
+                    <th>Category</th>
+                    <th>Type</th>
+                    <th>Payment</th>
+                    <th class="text-right">Amount</th>
+                    <th class="text-center">Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="txnTableBody"></tbody>
+              </table>
+            </div>
+
+            <div class="pagination-bar">
+              <span id="paginationInfo" class="muted">Showing 0–0 of 0</span>
+              <div class="pagination-controls">
+                <button class="btn btn-outline btn-sm" id="prevPageBtn">Previous</button>
+                <span id="pageIndicator" class="page-indicator">Page 1</span>
+                <button class="btn btn-outline btn-sm" id="nextPageBtn">Next</button>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- ===================== VIEW 4: MONTHLY BUDGET ===================== -->
+        <section class="view-section" id="view-budget">
+          <div class="budget-summary-strip" id="budgetSummaryStrip">
+            <div class="strip-item">
+              <span class="strip-label">Selected Budget Month</span>
+              <strong id="bgtSelectedMonth">2025-12</strong>
+            </div>
+            <div class="strip-item">
+              <span class="strip-label">Total Monthly Budget</span>
+              <strong id="bgtTotalAllocated">₹0</strong>
+            </div>
+            <div class="strip-item">
+              <span class="strip-label">Actual Spent</span>
+              <strong id="bgtTotalActual">₹0</strong>
+            </div>
+            <div class="strip-item">
+              <span class="strip-label">Remaining Budget</span>
+              <strong id="bgtRemaining">₹0</strong>
+            </div>
+            <div class="strip-item">
+              <span class="strip-label">Utilization</span>
+              <strong id="bgtUtilizationPct">0%</strong>
+            </div>
+          </div>
+
+          <div class="split-grid budget-layout">
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Set Monthly Budget</h2>
+                  <p class="card-desc">Update category limit for any user and month</p>
+                </div>
+              </div>
+              <form id="budgetForm" class="entry-form">
+                <div class="form-group">
+                  <label for="bgtUserSelect">User</label>
+                  <select id="bgtUserSelect" required></select>
+                </div>
+                <div class="form-group">
+                  <label for="bgtMonthSelect">Month (YYYY-MM)</label>
+                  <select id="bgtMonthSelect" required></select>
+                </div>
+                <div class="form-group">
+                  <label for="bgtCategorySelect">Expense Category</label>
+                  <select id="bgtCategorySelect" required></select>
+                </div>
+                <div class="form-group">
+                  <label for="bgtAmountInput">Monthly Limit (₹)</label>
+                  <input type="number" id="bgtAmountInput" min="100" max="500000" step="50" required placeholder="e.g., 5000" />
+                </div>
+                <label class="checkbox-row">
+                  <input type="checkbox" id="bgtApplyAllMonths" />
+                  <span>Apply this limit to all 12 months of 2025 for this user</span>
+                </label>
+                <button type="submit" class="btn btn-primary btn-full">Save Budget Allocation</button>
+              </form>
+            </article>
+
+            <article class="card">
+              <div class="card-header">
+                <div>
+                  <h2 class="card-title">Budget vs. Actual by Category</h2>
+                  <p class="card-desc">Overspending indicators flag categories exceeding 85% or 100%</p>
+                </div>
+                <select id="bgtViewMonth" class="inline-select" aria-label="View budget month"></select>
+              </div>
+              <div class="budget-bars-list" id="budgetBarsList"></div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ===================== VIEW 5: CATEGORY TRACKING ===================== -->
+        <section class="view-section" id="view-categories">
+          <div class="category-filter-bar">
+            <div>
+              <h2 class="section-heading">Category-Wise Expense Tracking</h2>
+              <p class="card-desc">Essential vs. discretionary classification helps identify unnecessary spending</p>
+            </div>
+            <div class="segmented" role="group" aria-label="Filter category classification">
+              <button class="seg-btn active" data-ess="ALL">All</button>
+              <button class="seg-btn" data-ess="Y">Essential</button>
+              <button class="seg-btn" data-ess="N">Discretionary</button>
+            </div>
+          </div>
+          <div class="category-cards-grid" id="categoryCardsGrid"></div>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <span>Personal Expense Tracker &amp; Budget Dashboard • HTML, CSS, JavaScript, Chart.js</span>
+        <span>Schema aligned with Python ETL, Oracle SQL &amp; Power BI</span>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Quick Add / Edit Modal -->
+  <div class="modal-overlay" id="editModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="modalTitle">Edit Transaction</h2>
+        <button class="icon-btn" id="closeModalBtn" aria-label="Close modal">&times;</button>
+      </div>
+      <form id="editTxnForm" class="entry-form">
+        <input type="hidden" id="editTxnId" />
+        <div class="form-row">
+          <div class="form-group">
+            <label for="editUser">User</label>
+            <select id="editUser" required></select>
+          </div>
+          <div class="form-group">
+            <label for="editType">Type</label>
+            <select id="editType" required>
+              <option value="Expense">Expense</option>
+              <option value="Income">Income</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="editDate">Date</label>
+            <input type="date" id="editDate" required />
+          </div>
+          <div class="form-group">
+            <label for="editAmount">Amount (₹)</label>
+            <input type="number" id="editAmount" min="1" max="500000" step="0.01" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="editDesc">Description</label>
+          <input type="text" id="editDesc" maxlength="160" required />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="editCategory">Category</label>
+            <select id="editCategory" required></select>
+          </div>
+          <div class="form-group">
+            <label for="editPayment">Payment Method</label>
+            <select id="editPayment" required>
+              <option value="UPI">UPI</option>
+              <option value="Credit Card">Credit Card</option>
+              <option value="Debit Card">Debit Card</option>
+              <option value="Net Banking">Net Banking</option>
+              <option value="Cash">Cash</option>
+            </select>
+          </div>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" id="cancelModalBtn">Cancel</button>
+          <button type="submit" class="btn btn-primary" id="saveModalBtn">Save Changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Load verified seed dataset generated from Python pipeline -->
+  <script src="seed_data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

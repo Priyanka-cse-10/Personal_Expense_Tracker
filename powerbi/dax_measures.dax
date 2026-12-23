@@ -1,0 +1,121 @@
+// ============================================================================
+// dax_measures.dax
+// Personal Expense Tracker and Budget Dashboard — Power BI DAX Measure Library
+// Place these measures inside a dedicated "_Measures" table in Power BI Desktop.
+// ============================================================================
+
+// --- Core Financial KPIs ---
+Total Income =
+CALCULATE(
+    SUM(Fact_Transactions[amount]),
+    Fact_Transactions[transaction_type] = "Income"
+)
+
+Total Expenses =
+CALCULATE(
+    SUM(Fact_Transactions[amount]),
+    Fact_Transactions[transaction_type] = "Expense"
+)
+
+Total Savings =
+[Total Income] - [Total Expenses]
+
+Savings Percentage =
+DIVIDE([Total Savings], [Total Income], 0)
+
+Total Transactions =
+COUNTROWS(Fact_Transactions)
+
+Avg Daily Expense =
+VAR DaysInContext =
+    COUNTROWS(Dim_Date)
+RETURN
+    DIVIDE([Total Expenses], IF(DaysInContext > 0, DaysInContext, 1), 0)
+
+Highest Single Expense =
+CALCULATE(
+    MAX(Fact_Transactions[amount]),
+    Fact_Transactions[transaction_type] = "Expense"
+)
+
+// --- Category & Discretionary Analysis ---
+Expense Share % =
+DIVIDE(
+    [Total Expenses],
+    CALCULATE([Total Expenses], ALLSELECTED(Dim_Category[category_name])),
+    0
+)
+
+Discretionary Spending =
+CALCULATE(
+    [Total Expenses],
+    Dim_Category[is_essential] = "N"
+)
+
+Essential Spending =
+CALCULATE(
+    [Total Expenses],
+    Dim_Category[is_essential] = "Y"
+)
+
+Discretionary Spending % =
+DIVIDE([Discretionary Spending], [Total Expenses], 0)
+
+Highest Spending Category =
+VAR TopCatTable =
+    TOPN(
+        1,
+        VALUES(Dim_Category[category_name]),
+        [Total Expenses],
+        DESC
+    )
+RETURN
+    CONCATENATEX(TopCatTable, Dim_Category[category_name], ", ")
+
+// --- Budget & Variance KPIs ---
+Total Budget =
+SUM(Fact_Monthly_Budget[budget_amount])
+
+Remaining Budget =
+[Total Budget] - [Total Expenses]
+
+Budget Utilization % =
+DIVIDE([Total Expenses], [Total Budget], 0)
+
+Budget Variance INR =
+[Total Budget] - [Total Expenses]
+
+Budget Status =
+SWITCH(
+    TRUE(),
+    ISBLANK([Total Budget]) || [Total Budget] = 0, "No Budget",
+    [Budget Utilization %] > 1.00, "Over Budget",
+    [Budget Utilization %] >= 0.85, "Near Limit",
+    "Within Budget"
+)
+
+Overspending Flag =
+IF([Total Expenses] > [Total Budget], 1, 0)
+
+// --- Time Intelligence & Cumulative Measures ---
+Prev Month Expenses =
+CALCULATE(
+    [Total Expenses],
+    DATEADD(Dim_Date[Date], -1, MONTH)
+)
+
+MoM Expense Change =
+IF(
+    NOT ISBLANK([Prev Month Expenses]),
+    [Total Expenses] - [Prev Month Expenses],
+    BLANK()
+)
+
+MoM Expense Growth % =
+DIVIDE([MoM Expense Change], [Prev Month Expenses], BLANK())
+
+Cumulative Savings YTD =
+TOTALYTD([Total Savings], Dim_Date[Date])
+
+Cumulative Expenses YTD =
+TOTALYTD([Total Expenses], Dim_Date[Date])

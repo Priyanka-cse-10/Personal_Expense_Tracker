@@ -1,0 +1,4 @@
+user_id,full_name,email,occupation,city,monthly_income_target,currency_code,created_date
+USR001,Aarav Sharma,aarav.sharma@example.in,Final-Year Student & Intern,Bengaluru,28000.0,INR,2024-12-15
+USR002,Priya Nair,priya.nair@example.in,Junior Data Analyst,Pune,58000.0,INR,2024-12-18
+USR003,Rohan Verma,rohan.verma@example.in,Software Engineer,Hyderabad,72000.0,INR,2024-12-20
